@@ -12,15 +12,15 @@ teacher, the drift/burn checkers, and the retrain workflow that fixes it.
 >   `laya-train`, `laya-serve` (the compose stack), `laya-evals`, and the
 >   `laya-route*.sh` scripts. References to `compose*`, `tests/`, and
 >   `laya-route*.sh` in these docs mean a checkout of it.
-> - `hermes-laya-router` — the Hermes plugin that consumes the trained
->   router: sticky sessions, the allowance-normalized switch gate, metering.
+> - [hermes-laya-router](https://github.com/Crymfox/hermes-laya-router) — the Hermes plugin
+>   that consumes the trained router: sticky sessions, the allowance-normalized switch
+>   gate, metering.
 > - Trained checkpoints on HF: `laya-router-opencode-go` (capability-first,
 >   27-option) and `laya-router-opencode-go-frugal` (allowance-first,
 >   12-option).
 >
-> **Path convention:** these docs were originally written inside the Laya
-> repo's `routing/` directory — from this repo's root, drop the `routing/`
-> prefix on any path you see quoted elsewhere.
+> **Path note:** some paths in these docs (`compose*`, `tests/`, `routing/`) are quoted
+> from the Laya checkout. From this repo's root, drop the `routing/` prefix.
 
 ## The teacher policy
 

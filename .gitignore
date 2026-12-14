@@ -1,0 +1,4 @@
+# the plugin is its own repo, nested in place — never swallow it
+hermes-laya-router/
+__pycache__/
+*.tmp

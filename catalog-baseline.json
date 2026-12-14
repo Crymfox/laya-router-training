@@ -1,0 +1,156 @@
+{
+  "models": {
+    "claude-haiku-5-5": {
+      "context": 1000000,
+      "input_price": 0.1,
+      "monthly_usage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "output_price": 0.5
+    },
+    "deepseek-v4-pro": {
+      "context": 1000000,
+      "input_price": 0.66,
+      "monthly_usage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "output_price": 1.98
+    },
+    "deepseek-v4.1-flash": {
+      "context": 1000000,
+      "input_price": 0.15,
+      "monthly_usage": {
+        "go": 100,
+        "go-plus": 200,
+        "go-teams": 105
+      },
+      "output_price": 0.6
+    },
+    "gemini-4-argon": {
+      "context": 1048576,
+      "input_price": 4,
+      "monthly_usage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "output_price": 20
+    },
+    "glm-5.3": {
+      "context": 1000000,
+      "input_price": 1.4,
+      "monthly_usage": {
+        "go": 200,
+        "go-plus": 400,
+        "go-teams": 205
+      },
+      "output_price": 4.4
+    },
+    "glm-5.3-flash": {
+      "context": 1000000,
+      "input_price": 0.15,
+      "monthly_usage": {
+        "go": 60,
+        "go-plus": 180,
+        "go-teams": 65
+      },
+      "output_price": 0.5
+    },
+    "gpt-5.6-luna": {
+      "context": 1050000,
+      "input_price": 0.2,
+      "monthly_usage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "output_price": 1.2
+    },
+    "gpt-6-luna": {
+      "context": 1050000,
+      "input_price": 0.1,
+      "monthly_usage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "output_price": 0.5
+    },
+    "grok-4.7": {
+      "context": 500000,
+      "input_price": 2,
+      "monthly_usage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "output_price": 6
+    },
+    "hy3": {
+      "context": 256000,
+      "input_price": 0.14,
+      "monthly_usage": {
+        "go": 60,
+        "go-plus": 240,
+        "go-teams": 65
+      },
+      "output_price": 0.58
+    },
+    "hy4-flash": {
+      "context": 1048576,
+      "input_price": 0.07,
+      "monthly_usage": {
+        "go": 100,
+        "go-plus": 200,
+        "go-teams": 105
+      },
+      "output_price": 0.281
+    },
+    "kimi-k3.1-pro": {
+      "context": 1048576,
+      "input_price": 2,
+      "monthly_usage": {
+        "go": 60,
+        "go-plus": 120,
+        "go-teams": 65
+      },
+      "output_price": 10
+    },
+    "mimo-v2.6-flash": {
+      "context": 1048576,
+      "input_price": 0.14,
+      "monthly_usage": {
+        "go": 60,
+        "go-plus": 120,
+        "go-teams": 65
+      },
+      "output_price": 0.28
+    },
+    "qwen3.7-plus": {
+      "context": 1000000,
+      "input_price": 0.4,
+      "monthly_usage": {
+        "go": 60,
+        "go-plus": 180,
+        "go-teams": 65
+      },
+      "output_price": 1.6
+    },
+    "qwen4-max": {
+      "context": 1000000,
+      "input_price": 1.5,
+      "monthly_usage": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      },
+      "output_price": 4.5
+    }
+  },
+  "recorded_at": "2026-12-03T16:27:43+00:00",
+  "url": "https://opencode.ai/inference/go/v1/models"
+}

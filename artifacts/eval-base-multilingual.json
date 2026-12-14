@@ -1,0 +1,6674 @@
+{
+  "cases": [
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3469,
+        "choice": "hy4-flash",
+        "confidence": 0.2705,
+        "probabilities": {
+          "claude-haiku-5-5": 0.029,
+          "deepseek-v4-pro": 0.0091,
+          "deepseek-v4.1-flash": 0.0226,
+          "gemini-4-argon": 0.0157,
+          "glm-5.3": 0.0117,
+          "glm-5.3-flash": 0.0161,
+          "gpt-5.6-luna": 0.2757,
+          "gpt-6-luna": 0.0728,
+          "grok-4.7": 0.0052,
+          "hy3": 0.0441,
+          "hy4-flash": 0.3469,
+          "kimi-k3.1-pro": 0.0191,
+          "mimo-v2.6-flash": 0.0352,
+          "qwen3.7-plus": 0.0618,
+          "qwen4-max": 0.0351
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3469,
+      "correct": true,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3469,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3469,
+        "choice": "hy4-flash",
+        "confidence": 0.2705,
+        "probabilities": {
+          "claude-haiku-5-5": 0.029,
+          "deepseek-v4-pro": 0.0091,
+          "deepseek-v4.1-flash": 0.0226,
+          "gemini-4-argon": 0.0157,
+          "glm-5.3": 0.0117,
+          "glm-5.3-flash": 0.0161,
+          "gpt-5.6-luna": 0.2757,
+          "gpt-6-luna": 0.0728,
+          "grok-4.7": 0.0052,
+          "hy3": 0.0441,
+          "hy4-flash": 0.3469,
+          "kimi-k3.1-pro": 0.0191,
+          "mimo-v2.6-flash": 0.0352,
+          "qwen3.7-plus": 0.0618,
+          "qwen4-max": 0.0351
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3469,
+      "correct": true,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3469,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3469,
+        "choice": "hy4-flash",
+        "confidence": 0.2705,
+        "probabilities": {
+          "claude-haiku-5-5": 0.029,
+          "deepseek-v4-pro": 0.0091,
+          "deepseek-v4.1-flash": 0.0226,
+          "gemini-4-argon": 0.0157,
+          "glm-5.3": 0.0117,
+          "glm-5.3-flash": 0.0161,
+          "gpt-5.6-luna": 0.2757,
+          "gpt-6-luna": 0.0728,
+          "grok-4.7": 0.0052,
+          "hy3": 0.0441,
+          "hy4-flash": 0.3469,
+          "kimi-k3.1-pro": 0.0191,
+          "mimo-v2.6-flash": 0.0352,
+          "qwen3.7-plus": 0.0618,
+          "qwen4-max": 0.0351
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3469,
+      "correct": true,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3469,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2719,
+        "choice": "hy4-flash",
+        "confidence": 0.1733,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0214,
+          "deepseek-v4-pro": 0.0151,
+          "deepseek-v4.1-flash": 0.0428,
+          "gemini-4-argon": 0.0162,
+          "glm-5.3": 0.0288,
+          "glm-5.3-flash": 0.0597,
+          "gpt-5.6-luna": 0.2058,
+          "gpt-6-luna": 0.0855,
+          "grok-4.7": 0.01,
+          "hy3": 0.0415,
+          "hy4-flash": 0.2719,
+          "kimi-k3.1-pro": 0.02,
+          "mimo-v2.6-flash": 0.0402,
+          "qwen3.7-plus": 0.1137,
+          "qwen4-max": 0.0274
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2719,
+      "correct": true,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.2719,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.256,
+        "choice": "hy4-flash",
+        "confidence": 0.1833,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0309,
+          "deepseek-v4-pro": 0.019,
+          "deepseek-v4.1-flash": 0.0479,
+          "gemini-4-argon": 0.0151,
+          "glm-5.3": 0.0174,
+          "glm-5.3-flash": 0.0247,
+          "gpt-5.6-luna": 0.207,
+          "gpt-6-luna": 0.0427,
+          "grok-4.7": 0.0101,
+          "hy3": 0.0572,
+          "hy4-flash": 0.256,
+          "kimi-k3.1-pro": 0.0226,
+          "mimo-v2.6-flash": 0.0475,
+          "qwen3.7-plus": 0.1716,
+          "qwen4-max": 0.0303
+        },
+        "type": "choice"
+      },
+      "confidence": 0.256,
+      "correct": true,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.256,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4324,
+        "choice": "hy4-flash",
+        "confidence": 0.2691,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0268,
+          "deepseek-v4-pro": 0.0096,
+          "deepseek-v4.1-flash": 0.0242,
+          "gemini-4-argon": 0.0107,
+          "glm-5.3": 0.0189,
+          "glm-5.3-flash": 0.047,
+          "gpt-5.6-luna": 0.1488,
+          "gpt-6-luna": 0.079,
+          "grok-4.7": 0.0107,
+          "hy3": 0.0314,
+          "hy4-flash": 0.4324,
+          "kimi-k3.1-pro": 0.0113,
+          "mimo-v2.6-flash": 0.0476,
+          "qwen3.7-plus": 0.0828,
+          "qwen4-max": 0.0187
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4324,
+      "correct": true,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.4324,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3023,
+        "choice": "deepseek-v4.1-flash",
+        "confidence": 0.3038,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0125,
+          "deepseek-v4-pro": 0.0114,
+          "deepseek-v4.1-flash": 0.3023,
+          "gemini-4-argon": 0.0125,
+          "glm-5.3": 0.0105,
+          "glm-5.3-flash": 0.0207,
+          "gpt-5.6-luna": 0.1948,
+          "gpt-6-luna": 0.0172,
+          "grok-4.7": 0.0094,
+          "hy3": 0.0339,
+          "hy4-flash": 0.2875,
+          "kimi-k3.1-pro": 0.0202,
+          "mimo-v2.6-flash": 0.0186,
+          "qwen3.7-plus": 0.0339,
+          "qwen4-max": 0.0146
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3023,
+      "correct": false,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3023,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.46,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.5042,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0035,
+          "deepseek-v4-pro": 0.0044,
+          "deepseek-v4.1-flash": 0.3273,
+          "gemini-4-argon": 0.0042,
+          "glm-5.3": 0.0036,
+          "glm-5.3-flash": 0.0051,
+          "gpt-5.6-luna": 0.46,
+          "gpt-6-luna": 0.0084,
+          "grok-4.7": 0.0035,
+          "hy3": 0.0084,
+          "hy4-flash": 0.147,
+          "kimi-k3.1-pro": 0.005,
+          "mimo-v2.6-flash": 0.006,
+          "qwen3.7-plus": 0.0087,
+          "qwen4-max": 0.0047
+        },
+        "type": "choice"
+      },
+      "confidence": 0.46,
+      "correct": false,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.46,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8408,
+        "choice": "deepseek-v4.1-flash",
+        "confidence": 0.749,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0059,
+          "deepseek-v4-pro": 0.0041,
+          "deepseek-v4.1-flash": 0.8408,
+          "gemini-4-argon": 0.0047,
+          "glm-5.3": 0.0011,
+          "glm-5.3-flash": 0.0022,
+          "gpt-5.6-luna": 0.0994,
+          "gpt-6-luna": 0.0059,
+          "grok-4.7": 0.0025,
+          "hy3": 0.0028,
+          "hy4-flash": 0.0172,
+          "kimi-k3.1-pro": 0.0041,
+          "mimo-v2.6-flash": 0.0017,
+          "qwen3.7-plus": 0.0066,
+          "qwen4-max": 0.0011
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8408,
+      "correct": false,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8408,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9785,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.9456,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0085,
+          "deepseek-v4-pro": 0.0002,
+          "deepseek-v4.1-flash": 0.0002,
+          "gemini-4-argon": 0.0023,
+          "glm-5.3": 0.0005,
+          "glm-5.3-flash": 0.0007,
+          "gpt-5.6-luna": 0.9785,
+          "gpt-6-luna": 0.0012,
+          "grok-4.7": 0.0009,
+          "hy3": 0.0004,
+          "hy4-flash": 0.0019,
+          "kimi-k3.1-pro": 0.0031,
+          "mimo-v2.6-flash": 0.0009,
+          "qwen3.7-plus": 0.0006,
+          "qwen4-max": 0.0002
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9785,
+      "correct": false,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9785,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9998,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.999,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0,
+          "deepseek-v4-pro": 0.0,
+          "deepseek-v4.1-flash": 0.0,
+          "gemini-4-argon": 0.0001,
+          "glm-5.3": 0.0,
+          "glm-5.3-flash": 0.0,
+          "gpt-5.6-luna": 0.9998,
+          "gpt-6-luna": 0.0001,
+          "grok-4.7": 0.0,
+          "hy3": 0.0,
+          "hy4-flash": 0.0,
+          "kimi-k3.1-pro": 0.0,
+          "mimo-v2.6-flash": 0.0,
+          "qwen3.7-plus": 0.0,
+          "qwen4-max": 0.0
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9998,
+      "correct": false,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9998,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9833,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.9573,
+        "probabilities": {
+          "claude-haiku-5-5": 0.003,
+          "deepseek-v4-pro": 0.0001,
+          "deepseek-v4.1-flash": 0.0002,
+          "gemini-4-argon": 0.0012,
+          "glm-5.3": 0.0001,
+          "glm-5.3-flash": 0.0001,
+          "gpt-5.6-luna": 0.9833,
+          "gpt-6-luna": 0.0026,
+          "grok-4.7": 0.0005,
+          "hy3": 0.0001,
+          "hy4-flash": 0.0008,
+          "kimi-k3.1-pro": 0.0068,
+          "mimo-v2.6-flash": 0.0008,
+          "qwen3.7-plus": 0.0003,
+          "qwen4-max": 0.0001
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9833,
+      "correct": false,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9833,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3411,
+        "choice": "hy4-flash",
+        "confidence": 0.2488,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0249,
+          "deepseek-v4-pro": 0.0302,
+          "deepseek-v4.1-flash": 0.0217,
+          "gemini-4-argon": 0.0113,
+          "glm-5.3": 0.008,
+          "glm-5.3-flash": 0.0272,
+          "gpt-5.6-luna": 0.086,
+          "gpt-6-luna": 0.0248,
+          "grok-4.7": 0.0216,
+          "hy3": 0.0145,
+          "hy4-flash": 0.3411,
+          "kimi-k3.1-pro": 0.0291,
+          "mimo-v2.6-flash": 0.1948,
+          "qwen3.7-plus": 0.1562,
+          "qwen4-max": 0.0086
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3411,
+      "correct": false,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3411,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5091,
+        "choice": "hy4-flash",
+        "confidence": 0.3399,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0286,
+          "deepseek-v4-pro": 0.0226,
+          "deepseek-v4.1-flash": 0.0111,
+          "gemini-4-argon": 0.0088,
+          "glm-5.3": 0.0046,
+          "glm-5.3-flash": 0.0152,
+          "gpt-5.6-luna": 0.1284,
+          "gpt-6-luna": 0.0272,
+          "grok-4.7": 0.0147,
+          "hy3": 0.0352,
+          "hy4-flash": 0.5091,
+          "kimi-k3.1-pro": 0.0231,
+          "mimo-v2.6-flash": 0.0746,
+          "qwen3.7-plus": 0.0883,
+          "qwen4-max": 0.0083
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5091,
+      "correct": false,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5091,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3678,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.3408,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0171,
+          "deepseek-v4-pro": 0.0229,
+          "deepseek-v4.1-flash": 0.0237,
+          "gemini-4-argon": 0.0097,
+          "glm-5.3": 0.0057,
+          "glm-5.3-flash": 0.0203,
+          "gpt-5.6-luna": 0.0565,
+          "gpt-6-luna": 0.015,
+          "grok-4.7": 0.0201,
+          "hy3": 0.0144,
+          "hy4-flash": 0.3382,
+          "kimi-k3.1-pro": 0.0196,
+          "mimo-v2.6-flash": 0.3678,
+          "qwen3.7-plus": 0.0604,
+          "qwen4-max": 0.0086
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3678,
+      "correct": true,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3678,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5711,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.5054,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0243,
+          "deepseek-v4-pro": 0.0151,
+          "deepseek-v4.1-flash": 0.0056,
+          "gemini-4-argon": 0.0069,
+          "glm-5.3": 0.0046,
+          "glm-5.3-flash": 0.0064,
+          "gpt-5.6-luna": 0.5711,
+          "gpt-6-luna": 0.0054,
+          "grok-4.7": 0.0076,
+          "hy3": 0.0094,
+          "hy4-flash": 0.0383,
+          "kimi-k3.1-pro": 0.0121,
+          "mimo-v2.6-flash": 0.2696,
+          "qwen3.7-plus": 0.0132,
+          "qwen4-max": 0.0105
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5711,
+      "correct": false,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5711,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3523,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.2958,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0624,
+          "deepseek-v4-pro": 0.0228,
+          "deepseek-v4.1-flash": 0.0076,
+          "gemini-4-argon": 0.0165,
+          "glm-5.3": 0.0081,
+          "glm-5.3-flash": 0.0127,
+          "gpt-5.6-luna": 0.3523,
+          "gpt-6-luna": 0.0075,
+          "grok-4.7": 0.0166,
+          "hy3": 0.0208,
+          "hy4-flash": 0.0944,
+          "kimi-k3.1-pro": 0.051,
+          "mimo-v2.6-flash": 0.2843,
+          "qwen3.7-plus": 0.0273,
+          "qwen4-max": 0.0156
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3523,
+      "correct": false,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3523,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5274,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4637,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0162,
+          "deepseek-v4-pro": 0.0116,
+          "deepseek-v4.1-flash": 0.011,
+          "gemini-4-argon": 0.0061,
+          "glm-5.3": 0.0049,
+          "glm-5.3-flash": 0.0174,
+          "gpt-5.6-luna": 0.5274,
+          "gpt-6-luna": 0.0088,
+          "grok-4.7": 0.0071,
+          "hy3": 0.0168,
+          "hy4-flash": 0.0347,
+          "kimi-k3.1-pro": 0.0165,
+          "mimo-v2.6-flash": 0.2896,
+          "qwen3.7-plus": 0.0204,
+          "qwen4-max": 0.0116
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5274,
+      "correct": false,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5274,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.6475,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4633,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0762,
+          "deepseek-v4-pro": 0.0113,
+          "deepseek-v4.1-flash": 0.0057,
+          "gemini-4-argon": 0.0228,
+          "glm-5.3": 0.0039,
+          "glm-5.3-flash": 0.0067,
+          "gpt-5.6-luna": 0.6475,
+          "gpt-6-luna": 0.0493,
+          "grok-4.7": 0.0136,
+          "hy3": 0.0094,
+          "hy4-flash": 0.0175,
+          "kimi-k3.1-pro": 0.0202,
+          "mimo-v2.6-flash": 0.0626,
+          "qwen3.7-plus": 0.0444,
+          "qwen4-max": 0.0089
+        },
+        "type": "choice"
+      },
+      "confidence": 0.6475,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.6475,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4158,
+        "choice": "claude-haiku-5-5",
+        "confidence": 0.3599,
+        "probabilities": {
+          "claude-haiku-5-5": 0.4158,
+          "deepseek-v4-pro": 0.0236,
+          "deepseek-v4.1-flash": 0.0041,
+          "gemini-4-argon": 0.0068,
+          "glm-5.3": 0.0024,
+          "glm-5.3-flash": 0.0089,
+          "gpt-5.6-luna": 0.2233,
+          "gpt-6-luna": 0.0135,
+          "grok-4.7": 0.0065,
+          "hy3": 0.0077,
+          "hy4-flash": 0.0217,
+          "kimi-k3.1-pro": 0.0167,
+          "mimo-v2.6-flash": 0.1102,
+          "qwen3.7-plus": 0.1289,
+          "qwen4-max": 0.0099
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4158,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4158,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.6561,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4919,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0448,
+          "deepseek-v4-pro": 0.0181,
+          "deepseek-v4.1-flash": 0.0073,
+          "gemini-4-argon": 0.0097,
+          "glm-5.3": 0.0022,
+          "glm-5.3-flash": 0.0062,
+          "gpt-5.6-luna": 0.6561,
+          "gpt-6-luna": 0.0607,
+          "grok-4.7": 0.0082,
+          "hy3": 0.0054,
+          "hy4-flash": 0.0165,
+          "kimi-k3.1-pro": 0.0094,
+          "mimo-v2.6-flash": 0.0577,
+          "qwen3.7-plus": 0.0924,
+          "qwen4-max": 0.0053
+        },
+        "type": "choice"
+      },
+      "confidence": 0.6561,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.6561,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5133,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.5259,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0012,
+          "deepseek-v4-pro": 0.5133,
+          "deepseek-v4.1-flash": 0.0008,
+          "gemini-4-argon": 0.0021,
+          "glm-5.3": 0.0008,
+          "glm-5.3-flash": 0.0012,
+          "gpt-5.6-luna": 0.1664,
+          "gpt-6-luna": 0.0031,
+          "grok-4.7": 0.0014,
+          "hy3": 0.0014,
+          "hy4-flash": 0.0032,
+          "kimi-k3.1-pro": 0.0028,
+          "mimo-v2.6-flash": 0.2315,
+          "qwen3.7-plus": 0.0698,
+          "qwen4-max": 0.0011
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5133,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5133,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4299,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.5153,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0006,
+          "deepseek-v4-pro": 0.1626,
+          "deepseek-v4.1-flash": 0.0004,
+          "gemini-4-argon": 0.0011,
+          "glm-5.3": 0.0004,
+          "glm-5.3-flash": 0.0005,
+          "gpt-5.6-luna": 0.4299,
+          "gpt-6-luna": 0.0058,
+          "grok-4.7": 0.0006,
+          "hy3": 0.0006,
+          "hy4-flash": 0.0016,
+          "kimi-k3.1-pro": 0.0014,
+          "mimo-v2.6-flash": 0.3108,
+          "qwen3.7-plus": 0.0832,
+          "qwen4-max": 0.0005
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4299,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4299,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4368,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.5382,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0011,
+          "deepseek-v4-pro": 0.0257,
+          "deepseek-v4.1-flash": 0.0009,
+          "gemini-4-argon": 0.0024,
+          "glm-5.3": 0.0009,
+          "glm-5.3-flash": 0.0011,
+          "gpt-5.6-luna": 0.3311,
+          "gpt-6-luna": 0.0043,
+          "grok-4.7": 0.0014,
+          "hy3": 0.0009,
+          "hy4-flash": 0.0031,
+          "kimi-k3.1-pro": 0.0014,
+          "mimo-v2.6-flash": 0.188,
+          "qwen3.7-plus": 0.4368,
+          "qwen4-max": 0.001
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4368,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4368,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.6021,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4211,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0158,
+          "deepseek-v4-pro": 0.0042,
+          "deepseek-v4.1-flash": 0.0041,
+          "gemini-4-argon": 0.007,
+          "glm-5.3": 0.0495,
+          "glm-5.3-flash": 0.0868,
+          "gpt-5.6-luna": 0.6021,
+          "gpt-6-luna": 0.0546,
+          "grok-4.7": 0.0181,
+          "hy3": 0.0093,
+          "hy4-flash": 0.0287,
+          "kimi-k3.1-pro": 0.0058,
+          "mimo-v2.6-flash": 0.0405,
+          "qwen3.7-plus": 0.0646,
+          "qwen4-max": 0.0088
+        },
+        "type": "choice"
+      },
+      "confidence": 0.6021,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.6021,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.6212,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4547,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0166,
+          "deepseek-v4-pro": 0.0037,
+          "deepseek-v4.1-flash": 0.0032,
+          "gemini-4-argon": 0.0053,
+          "glm-5.3": 0.0385,
+          "glm-5.3-flash": 0.0532,
+          "gpt-5.6-luna": 0.6212,
+          "gpt-6-luna": 0.0891,
+          "grok-4.7": 0.0082,
+          "hy3": 0.0086,
+          "hy4-flash": 0.022,
+          "kimi-k3.1-pro": 0.0052,
+          "mimo-v2.6-flash": 0.032,
+          "qwen3.7-plus": 0.0856,
+          "qwen4-max": 0.0075
+        },
+        "type": "choice"
+      },
+      "confidence": 0.6212,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.6212,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.7986,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.6465,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0084,
+          "deepseek-v4-pro": 0.0027,
+          "deepseek-v4.1-flash": 0.0032,
+          "gemini-4-argon": 0.0033,
+          "glm-5.3": 0.0254,
+          "glm-5.3-flash": 0.0468,
+          "gpt-5.6-luna": 0.7986,
+          "gpt-6-luna": 0.0224,
+          "grok-4.7": 0.0149,
+          "hy3": 0.0034,
+          "hy4-flash": 0.0105,
+          "kimi-k3.1-pro": 0.0031,
+          "mimo-v2.6-flash": 0.0214,
+          "qwen3.7-plus": 0.0316,
+          "qwen4-max": 0.0044
+        },
+        "type": "choice"
+      },
+      "confidence": 0.7986,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.7986,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8797,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.7717,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0036,
+          "deepseek-v4-pro": 0.0195,
+          "deepseek-v4.1-flash": 0.0409,
+          "gemini-4-argon": 0.003,
+          "glm-5.3": 0.0011,
+          "glm-5.3-flash": 0.0023,
+          "gpt-5.6-luna": 0.8797,
+          "gpt-6-luna": 0.0054,
+          "grok-4.7": 0.0041,
+          "hy3": 0.0011,
+          "hy4-flash": 0.0085,
+          "kimi-k3.1-pro": 0.0035,
+          "mimo-v2.6-flash": 0.011,
+          "qwen3.7-plus": 0.0152,
+          "qwen4-max": 0.0009
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8797,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8797,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.6984,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.5305,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0083,
+          "deepseek-v4-pro": 0.0333,
+          "deepseek-v4.1-flash": 0.0592,
+          "gemini-4-argon": 0.0086,
+          "glm-5.3": 0.0025,
+          "glm-5.3-flash": 0.0055,
+          "gpt-5.6-luna": 0.6984,
+          "gpt-6-luna": 0.0118,
+          "grok-4.7": 0.0136,
+          "hy3": 0.0035,
+          "hy4-flash": 0.0221,
+          "kimi-k3.1-pro": 0.0102,
+          "mimo-v2.6-flash": 0.0653,
+          "qwen3.7-plus": 0.0549,
+          "qwen4-max": 0.0028
+        },
+        "type": "choice"
+      },
+      "confidence": 0.6984,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.6984,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4069,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4096,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0167,
+          "deepseek-v4-pro": 0.2577,
+          "deepseek-v4.1-flash": 0.1789,
+          "gemini-4-argon": 0.0048,
+          "glm-5.3": 0.0015,
+          "glm-5.3-flash": 0.0051,
+          "gpt-5.6-luna": 0.4069,
+          "gpt-6-luna": 0.0067,
+          "grok-4.7": 0.0081,
+          "hy3": 0.0027,
+          "hy4-flash": 0.0142,
+          "kimi-k3.1-pro": 0.0082,
+          "mimo-v2.6-flash": 0.0757,
+          "qwen3.7-plus": 0.0109,
+          "qwen4-max": 0.0018
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4069,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4069,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8205,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.7373,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0009,
+          "deepseek-v4-pro": 0.8205,
+          "deepseek-v4.1-flash": 0.0107,
+          "gemini-4-argon": 0.0009,
+          "glm-5.3": 0.002,
+          "glm-5.3-flash": 0.0102,
+          "gpt-5.6-luna": 0.0016,
+          "gpt-6-luna": 0.0005,
+          "grok-4.7": 0.0005,
+          "hy3": 0.0085,
+          "hy4-flash": 0.0174,
+          "kimi-k3.1-pro": 0.002,
+          "mimo-v2.6-flash": 0.1176,
+          "qwen3.7-plus": 0.0007,
+          "qwen4-max": 0.006
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8205,
+      "correct": false,
+      "expected": "gpt-5.6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8205,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8205,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.7373,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0009,
+          "deepseek-v4-pro": 0.8205,
+          "deepseek-v4.1-flash": 0.0107,
+          "gemini-4-argon": 0.0009,
+          "glm-5.3": 0.002,
+          "glm-5.3-flash": 0.0102,
+          "gpt-5.6-luna": 0.0016,
+          "gpt-6-luna": 0.0005,
+          "grok-4.7": 0.0005,
+          "hy3": 0.0085,
+          "hy4-flash": 0.0174,
+          "kimi-k3.1-pro": 0.002,
+          "mimo-v2.6-flash": 0.1176,
+          "qwen3.7-plus": 0.0007,
+          "qwen4-max": 0.006
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8205,
+      "correct": false,
+      "expected": "gpt-5.6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8205,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8205,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.7373,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0009,
+          "deepseek-v4-pro": 0.8205,
+          "deepseek-v4.1-flash": 0.0107,
+          "gemini-4-argon": 0.0009,
+          "glm-5.3": 0.002,
+          "glm-5.3-flash": 0.0102,
+          "gpt-5.6-luna": 0.0016,
+          "gpt-6-luna": 0.0005,
+          "grok-4.7": 0.0005,
+          "hy3": 0.0085,
+          "hy4-flash": 0.0174,
+          "kimi-k3.1-pro": 0.002,
+          "mimo-v2.6-flash": 0.1176,
+          "qwen3.7-plus": 0.0007,
+          "qwen4-max": 0.006
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8205,
+      "correct": false,
+      "expected": "gpt-5.6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8205,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.803,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.7452,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0024,
+          "deepseek-v4-pro": 0.001,
+          "deepseek-v4.1-flash": 0.0021,
+          "gemini-4-argon": 0.0005,
+          "glm-5.3": 0.0003,
+          "glm-5.3-flash": 0.0017,
+          "gpt-5.6-luna": 0.1498,
+          "gpt-6-luna": 0.014,
+          "grok-4.7": 0.0008,
+          "hy3": 0.0033,
+          "hy4-flash": 0.0179,
+          "kimi-k3.1-pro": 0.0009,
+          "mimo-v2.6-flash": 0.803,
+          "qwen3.7-plus": 0.0016,
+          "qwen4-max": 0.0008
+        },
+        "type": "choice"
+      },
+      "confidence": 0.803,
+      "correct": false,
+      "expected": "gpt-5.6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.803,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.816,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.6959,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0052,
+          "deepseek-v4-pro": 0.002,
+          "deepseek-v4.1-flash": 0.0077,
+          "gemini-4-argon": 0.0018,
+          "glm-5.3": 0.0015,
+          "glm-5.3-flash": 0.0051,
+          "gpt-5.6-luna": 0.0373,
+          "gpt-6-luna": 0.0093,
+          "grok-4.7": 0.0028,
+          "hy3": 0.0098,
+          "hy4-flash": 0.0794,
+          "kimi-k3.1-pro": 0.003,
+          "mimo-v2.6-flash": 0.816,
+          "qwen3.7-plus": 0.0149,
+          "qwen4-max": 0.0041
+        },
+        "type": "choice"
+      },
+      "confidence": 0.816,
+      "correct": false,
+      "expected": "gpt-5.6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.816,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1843,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.1632,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0188,
+          "deepseek-v4-pro": 0.0146,
+          "deepseek-v4.1-flash": 0.1839,
+          "gemini-4-argon": 0.0133,
+          "glm-5.3": 0.0069,
+          "glm-5.3-flash": 0.0088,
+          "gpt-5.6-luna": 0.162,
+          "gpt-6-luna": 0.0805,
+          "grok-4.7": 0.0277,
+          "hy3": 0.0363,
+          "hy4-flash": 0.1251,
+          "kimi-k3.1-pro": 0.0334,
+          "mimo-v2.6-flash": 0.1843,
+          "qwen3.7-plus": 0.0875,
+          "qwen4-max": 0.0169
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1843,
+      "correct": false,
+      "expected": "gpt-5.6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1843,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.552,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.3328,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0272,
+          "deepseek-v4-pro": 0.0187,
+          "deepseek-v4.1-flash": 0.0114,
+          "gemini-4-argon": 0.0332,
+          "glm-5.3": 0.0205,
+          "glm-5.3-flash": 0.0615,
+          "gpt-5.6-luna": 0.0611,
+          "gpt-6-luna": 0.0206,
+          "grok-4.7": 0.0244,
+          "hy3": 0.0215,
+          "hy4-flash": 0.0682,
+          "kimi-k3.1-pro": 0.0184,
+          "mimo-v2.6-flash": 0.0401,
+          "qwen3.7-plus": 0.552,
+          "qwen4-max": 0.0212
+        },
+        "type": "choice"
+      },
+      "confidence": 0.552,
+      "correct": true,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.552,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3288,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.144,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0409,
+          "deepseek-v4-pro": 0.0291,
+          "deepseek-v4.1-flash": 0.0145,
+          "gemini-4-argon": 0.0614,
+          "glm-5.3": 0.0308,
+          "glm-5.3-flash": 0.1007,
+          "gpt-5.6-luna": 0.0712,
+          "gpt-6-luna": 0.0267,
+          "grok-4.7": 0.0392,
+          "hy3": 0.0385,
+          "hy4-flash": 0.0937,
+          "kimi-k3.1-pro": 0.0288,
+          "mimo-v2.6-flash": 0.0624,
+          "qwen3.7-plus": 0.3288,
+          "qwen4-max": 0.0333
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3288,
+      "correct": true,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3288,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2586,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1502,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0523,
+          "deepseek-v4-pro": 0.0467,
+          "deepseek-v4.1-flash": 0.0252,
+          "gemini-4-argon": 0.0223,
+          "glm-5.3": 0.0161,
+          "glm-5.3-flash": 0.0892,
+          "gpt-5.6-luna": 0.0708,
+          "gpt-6-luna": 0.0486,
+          "grok-4.7": 0.0232,
+          "hy3": 0.0139,
+          "hy4-flash": 0.1103,
+          "kimi-k3.1-pro": 0.014,
+          "mimo-v2.6-flash": 0.1802,
+          "qwen3.7-plus": 0.2586,
+          "qwen4-max": 0.0286
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2586,
+      "correct": true,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.2586,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8835,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.8034,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0006,
+          "deepseek-v4-pro": 0.0005,
+          "deepseek-v4.1-flash": 0.0279,
+          "gemini-4-argon": 0.0021,
+          "glm-5.3": 0.0004,
+          "glm-5.3-flash": 0.0005,
+          "gpt-5.6-luna": 0.8835,
+          "gpt-6-luna": 0.0541,
+          "grok-4.7": 0.0013,
+          "hy3": 0.0041,
+          "hy4-flash": 0.0023,
+          "kimi-k3.1-pro": 0.0001,
+          "mimo-v2.6-flash": 0.0002,
+          "qwen3.7-plus": 0.0214,
+          "qwen4-max": 0.0009
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8835,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8835,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8152,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.7607,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0004,
+          "deepseek-v4-pro": 0.0003,
+          "deepseek-v4.1-flash": 0.0135,
+          "gemini-4-argon": 0.0068,
+          "glm-5.3": 0.0001,
+          "glm-5.3-flash": 0.0003,
+          "gpt-5.6-luna": 0.8152,
+          "gpt-6-luna": 0.1393,
+          "grok-4.7": 0.0006,
+          "hy3": 0.0011,
+          "hy4-flash": 0.0014,
+          "kimi-k3.1-pro": 0.0001,
+          "mimo-v2.6-flash": 0.0002,
+          "qwen3.7-plus": 0.0203,
+          "qwen4-max": 0.0004
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8152,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8152,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.943,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.8932,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0001,
+          "deepseek-v4-pro": 0.0001,
+          "deepseek-v4.1-flash": 0.0284,
+          "gemini-4-argon": 0.0006,
+          "glm-5.3": 0.0001,
+          "glm-5.3-flash": 0.0002,
+          "gpt-5.6-luna": 0.943,
+          "gpt-6-luna": 0.0084,
+          "grok-4.7": 0.0002,
+          "hy3": 0.0006,
+          "hy4-flash": 0.0007,
+          "kimi-k3.1-pro": 0.0,
+          "mimo-v2.6-flash": 0.0,
+          "qwen3.7-plus": 0.0174,
+          "qwen4-max": 0.0001
+        },
+        "type": "choice"
+      },
+      "confidence": 0.943,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.943,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1928,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.0916,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0598,
+          "deepseek-v4-pro": 0.0239,
+          "deepseek-v4.1-flash": 0.013,
+          "gemini-4-argon": 0.0637,
+          "glm-5.3": 0.0606,
+          "glm-5.3-flash": 0.1564,
+          "gpt-5.6-luna": 0.0562,
+          "gpt-6-luna": 0.0293,
+          "grok-4.7": 0.0826,
+          "hy3": 0.0666,
+          "hy4-flash": 0.0916,
+          "kimi-k3.1-pro": 0.0096,
+          "mimo-v2.6-flash": 0.0263,
+          "qwen3.7-plus": 0.1928,
+          "qwen4-max": 0.0676
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1928,
+      "correct": true,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.1928,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1355,
+        "choice": "glm-5.3-flash",
+        "confidence": 0.0596,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0674,
+          "deepseek-v4-pro": 0.048,
+          "deepseek-v4.1-flash": 0.0176,
+          "gemini-4-argon": 0.0534,
+          "glm-5.3": 0.049,
+          "glm-5.3-flash": 0.1355,
+          "gpt-5.6-luna": 0.0475,
+          "gpt-6-luna": 0.0291,
+          "grok-4.7": 0.1151,
+          "hy3": 0.0804,
+          "hy4-flash": 0.0855,
+          "kimi-k3.1-pro": 0.0142,
+          "mimo-v2.6-flash": 0.0329,
+          "qwen3.7-plus": 0.1079,
+          "qwen4-max": 0.1165
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1355,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1355,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3777,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.2014,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0909,
+          "deepseek-v4-pro": 0.0158,
+          "deepseek-v4.1-flash": 0.0135,
+          "gemini-4-argon": 0.1107,
+          "glm-5.3": 0.0209,
+          "glm-5.3-flash": 0.0621,
+          "gpt-5.6-luna": 0.0849,
+          "gpt-6-luna": 0.0205,
+          "grok-4.7": 0.0553,
+          "hy3": 0.0403,
+          "hy4-flash": 0.0376,
+          "kimi-k3.1-pro": 0.0101,
+          "mimo-v2.6-flash": 0.0227,
+          "qwen3.7-plus": 0.3777,
+          "qwen4-max": 0.037
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3777,
+      "correct": true,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3777,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9826,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.9521,
+        "probabilities": {
+          "claude-haiku-5-5": 0.001,
+          "deepseek-v4-pro": 0.0005,
+          "deepseek-v4.1-flash": 0.0015,
+          "gemini-4-argon": 0.0016,
+          "glm-5.3": 0.0009,
+          "glm-5.3-flash": 0.0017,
+          "gpt-5.6-luna": 0.9826,
+          "gpt-6-luna": 0.0033,
+          "grok-4.7": 0.0007,
+          "hy3": 0.0007,
+          "hy4-flash": 0.003,
+          "kimi-k3.1-pro": 0.0003,
+          "mimo-v2.6-flash": 0.0006,
+          "qwen3.7-plus": 0.0013,
+          "qwen4-max": 0.0004
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9826,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9826,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.996,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.9871,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0005,
+          "deepseek-v4-pro": 0.0001,
+          "deepseek-v4.1-flash": 0.0002,
+          "gemini-4-argon": 0.0003,
+          "glm-5.3": 0.0001,
+          "glm-5.3-flash": 0.0002,
+          "gpt-5.6-luna": 0.996,
+          "gpt-6-luna": 0.0009,
+          "grok-4.7": 0.0001,
+          "hy3": 0.0001,
+          "hy4-flash": 0.001,
+          "kimi-k3.1-pro": 0.0,
+          "mimo-v2.6-flash": 0.0002,
+          "qwen3.7-plus": 0.0002,
+          "qwen4-max": 0.0
+        },
+        "type": "choice"
+      },
+      "confidence": 0.996,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.996,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5686,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.393,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0125,
+          "deepseek-v4-pro": 0.0175,
+          "deepseek-v4.1-flash": 0.0132,
+          "gemini-4-argon": 0.1062,
+          "glm-5.3": 0.0213,
+          "glm-5.3-flash": 0.0251,
+          "gpt-5.6-luna": 0.5686,
+          "gpt-6-luna": 0.0851,
+          "grok-4.7": 0.0205,
+          "hy3": 0.0075,
+          "hy4-flash": 0.0324,
+          "kimi-k3.1-pro": 0.0058,
+          "mimo-v2.6-flash": 0.0086,
+          "qwen3.7-plus": 0.0683,
+          "qwen4-max": 0.0074
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5686,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5686,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9559,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.8963,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0087,
+          "deepseek-v4-pro": 0.005,
+          "deepseek-v4.1-flash": 0.0004,
+          "gemini-4-argon": 0.0034,
+          "glm-5.3": 0.0012,
+          "glm-5.3-flash": 0.0009,
+          "gpt-5.6-luna": 0.9559,
+          "gpt-6-luna": 0.0015,
+          "grok-4.7": 0.0014,
+          "hy3": 0.0013,
+          "hy4-flash": 0.0003,
+          "kimi-k3.1-pro": 0.0039,
+          "mimo-v2.6-flash": 0.01,
+          "qwen3.7-plus": 0.0025,
+          "qwen4-max": 0.0035
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9559,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9559,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9559,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.8963,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0087,
+          "deepseek-v4-pro": 0.005,
+          "deepseek-v4.1-flash": 0.0004,
+          "gemini-4-argon": 0.0034,
+          "glm-5.3": 0.0012,
+          "glm-5.3-flash": 0.0009,
+          "gpt-5.6-luna": 0.9559,
+          "gpt-6-luna": 0.0015,
+          "grok-4.7": 0.0014,
+          "hy3": 0.0013,
+          "hy4-flash": 0.0003,
+          "kimi-k3.1-pro": 0.0039,
+          "mimo-v2.6-flash": 0.01,
+          "qwen3.7-plus": 0.0025,
+          "qwen4-max": 0.0035
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9559,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9559,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9559,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.8963,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0087,
+          "deepseek-v4-pro": 0.005,
+          "deepseek-v4.1-flash": 0.0004,
+          "gemini-4-argon": 0.0034,
+          "glm-5.3": 0.0012,
+          "glm-5.3-flash": 0.0009,
+          "gpt-5.6-luna": 0.9559,
+          "gpt-6-luna": 0.0015,
+          "grok-4.7": 0.0014,
+          "hy3": 0.0013,
+          "hy4-flash": 0.0003,
+          "kimi-k3.1-pro": 0.0039,
+          "mimo-v2.6-flash": 0.01,
+          "qwen3.7-plus": 0.0025,
+          "qwen4-max": 0.0035
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9559,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9559,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3005,
+        "choice": "claude-haiku-5-5",
+        "confidence": 0.3177,
+        "probabilities": {
+          "claude-haiku-5-5": 0.3005,
+          "deepseek-v4-pro": 0.0628,
+          "deepseek-v4.1-flash": 0.0009,
+          "gemini-4-argon": 0.026,
+          "glm-5.3": 0.0014,
+          "glm-5.3-flash": 0.0039,
+          "gpt-5.6-luna": 0.0813,
+          "gpt-6-luna": 0.0006,
+          "grok-4.7": 0.1043,
+          "hy3": 0.0028,
+          "hy4-flash": 0.0024,
+          "kimi-k3.1-pro": 0.2133,
+          "mimo-v2.6-flash": 0.1867,
+          "qwen3.7-plus": 0.0105,
+          "qwen4-max": 0.0023
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3005,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3005,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3379,
+        "choice": "claude-haiku-5-5",
+        "confidence": 0.2911,
+        "probabilities": {
+          "claude-haiku-5-5": 0.3379,
+          "deepseek-v4-pro": 0.145,
+          "deepseek-v4.1-flash": 0.0034,
+          "gemini-4-argon": 0.1072,
+          "glm-5.3": 0.0036,
+          "glm-5.3-flash": 0.0131,
+          "gpt-5.6-luna": 0.1766,
+          "gpt-6-luna": 0.0011,
+          "grok-4.7": 0.0718,
+          "hy3": 0.0072,
+          "hy4-flash": 0.0068,
+          "kimi-k3.1-pro": 0.093,
+          "mimo-v2.6-flash": 0.0114,
+          "qwen3.7-plus": 0.0185,
+          "qwen4-max": 0.0034
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3379,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3379,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2573,
+        "choice": "grok-4.7",
+        "confidence": 0.2801,
+        "probabilities": {
+          "claude-haiku-5-5": 0.1197,
+          "deepseek-v4-pro": 0.0998,
+          "deepseek-v4.1-flash": 0.002,
+          "gemini-4-argon": 0.0717,
+          "glm-5.3": 0.0011,
+          "glm-5.3-flash": 0.0028,
+          "gpt-5.6-luna": 0.0857,
+          "gpt-6-luna": 0.0008,
+          "grok-4.7": 0.2573,
+          "hy3": 0.0034,
+          "hy4-flash": 0.0029,
+          "kimi-k3.1-pro": 0.0927,
+          "mimo-v2.6-flash": 0.244,
+          "qwen3.7-plus": 0.0134,
+          "qwen4-max": 0.0027
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2573,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2573,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2027,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0906,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0287,
+          "deepseek-v4-pro": 0.1076,
+          "deepseek-v4.1-flash": 0.0312,
+          "gemini-4-argon": 0.0353,
+          "glm-5.3": 0.0672,
+          "glm-5.3-flash": 0.046,
+          "gpt-5.6-luna": 0.2027,
+          "gpt-6-luna": 0.0227,
+          "grok-4.7": 0.0328,
+          "hy3": 0.0449,
+          "hy4-flash": 0.1444,
+          "kimi-k3.1-pro": 0.0291,
+          "mimo-v2.6-flash": 0.0466,
+          "qwen3.7-plus": 0.1196,
+          "qwen4-max": 0.0412
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2027,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2027,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1572,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0604,
+        "probabilities": {
+          "claude-haiku-5-5": 0.033,
+          "deepseek-v4-pro": 0.1175,
+          "deepseek-v4.1-flash": 0.0375,
+          "gemini-4-argon": 0.0417,
+          "glm-5.3": 0.073,
+          "glm-5.3-flash": 0.0442,
+          "gpt-5.6-luna": 0.1572,
+          "gpt-6-luna": 0.0246,
+          "grok-4.7": 0.0439,
+          "hy3": 0.0474,
+          "hy4-flash": 0.1461,
+          "kimi-k3.1-pro": 0.0393,
+          "mimo-v2.6-flash": 0.0515,
+          "qwen3.7-plus": 0.0928,
+          "qwen4-max": 0.0502
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1572,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1572,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1696,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.078,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0287,
+          "deepseek-v4-pro": 0.0949,
+          "deepseek-v4.1-flash": 0.0262,
+          "gemini-4-argon": 0.0453,
+          "glm-5.3": 0.0418,
+          "glm-5.3-flash": 0.0522,
+          "gpt-5.6-luna": 0.1345,
+          "gpt-6-luna": 0.0207,
+          "grok-4.7": 0.0333,
+          "hy3": 0.0493,
+          "hy4-flash": 0.1511,
+          "kimi-k3.1-pro": 0.0367,
+          "mimo-v2.6-flash": 0.0615,
+          "qwen3.7-plus": 0.1696,
+          "qwen4-max": 0.0542
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1696,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1696,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2584,
+        "choice": "claude-haiku-5-5",
+        "confidence": 0.1242,
+        "probabilities": {
+          "claude-haiku-5-5": 0.2584,
+          "deepseek-v4-pro": 0.0233,
+          "deepseek-v4.1-flash": 0.0187,
+          "gemini-4-argon": 0.0813,
+          "glm-5.3": 0.0487,
+          "glm-5.3-flash": 0.0846,
+          "gpt-5.6-luna": 0.1098,
+          "gpt-6-luna": 0.0082,
+          "grok-4.7": 0.0422,
+          "hy3": 0.0336,
+          "hy4-flash": 0.0747,
+          "kimi-k3.1-pro": 0.0196,
+          "mimo-v2.6-flash": 0.0502,
+          "qwen3.7-plus": 0.1212,
+          "qwen4-max": 0.0254
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2584,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2584,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3778,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.2675,
+        "probabilities": {
+          "claude-haiku-5-5": 0.2416,
+          "deepseek-v4-pro": 0.0223,
+          "deepseek-v4.1-flash": 0.0113,
+          "gemini-4-argon": 0.0475,
+          "glm-5.3": 0.026,
+          "glm-5.3-flash": 0.0817,
+          "gpt-5.6-luna": 0.0386,
+          "gpt-6-luna": 0.0056,
+          "grok-4.7": 0.0291,
+          "hy3": 0.0172,
+          "hy4-flash": 0.036,
+          "kimi-k3.1-pro": 0.0165,
+          "mimo-v2.6-flash": 0.033,
+          "qwen3.7-plus": 0.3778,
+          "qwen4-max": 0.0158
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3778,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3778,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2415,
+        "choice": "claude-haiku-5-5",
+        "confidence": 0.1586,
+        "probabilities": {
+          "claude-haiku-5-5": 0.2415,
+          "deepseek-v4-pro": 0.0195,
+          "deepseek-v4.1-flash": 0.0178,
+          "gemini-4-argon": 0.2012,
+          "glm-5.3": 0.0476,
+          "glm-5.3-flash": 0.0794,
+          "gpt-5.6-luna": 0.0615,
+          "gpt-6-luna": 0.0073,
+          "grok-4.7": 0.0355,
+          "hy3": 0.0216,
+          "hy4-flash": 0.0634,
+          "kimi-k3.1-pro": 0.0157,
+          "mimo-v2.6-flash": 0.0436,
+          "qwen3.7-plus": 0.1268,
+          "qwen4-max": 0.0175
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2415,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2415,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3046,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.1385,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0619,
+          "deepseek-v4-pro": 0.0446,
+          "deepseek-v4.1-flash": 0.0168,
+          "gemini-4-argon": 0.0368,
+          "glm-5.3": 0.038,
+          "glm-5.3-flash": 0.0511,
+          "gpt-5.6-luna": 0.3046,
+          "gpt-6-luna": 0.0411,
+          "grok-4.7": 0.0233,
+          "hy3": 0.0442,
+          "hy4-flash": 0.0551,
+          "kimi-k3.1-pro": 0.0121,
+          "mimo-v2.6-flash": 0.082,
+          "qwen3.7-plus": 0.1427,
+          "qwen4-max": 0.0455
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3046,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3046,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.7729,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.6142,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0227,
+          "deepseek-v4-pro": 0.0152,
+          "deepseek-v4.1-flash": 0.003,
+          "gemini-4-argon": 0.0156,
+          "glm-5.3": 0.0045,
+          "glm-5.3-flash": 0.0052,
+          "gpt-5.6-luna": 0.7729,
+          "gpt-6-luna": 0.0137,
+          "grok-4.7": 0.0045,
+          "hy3": 0.0069,
+          "hy4-flash": 0.0145,
+          "kimi-k3.1-pro": 0.0041,
+          "mimo-v2.6-flash": 0.0516,
+          "qwen3.7-plus": 0.055,
+          "qwen4-max": 0.0106
+        },
+        "type": "choice"
+      },
+      "confidence": 0.7729,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.7729,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.319,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.1406,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0763,
+          "deepseek-v4-pro": 0.0597,
+          "deepseek-v4.1-flash": 0.0135,
+          "gemini-4-argon": 0.0255,
+          "glm-5.3": 0.0506,
+          "glm-5.3-flash": 0.0727,
+          "gpt-5.6-luna": 0.319,
+          "gpt-6-luna": 0.0328,
+          "grok-4.7": 0.025,
+          "hy3": 0.0535,
+          "hy4-flash": 0.0498,
+          "kimi-k3.1-pro": 0.011,
+          "mimo-v2.6-flash": 0.0636,
+          "qwen3.7-plus": 0.1049,
+          "qwen4-max": 0.042
+        },
+        "type": "choice"
+      },
+      "confidence": 0.319,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.319,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1139,
+        "choice": "glm-5.3",
+        "confidence": 0.0458,
+        "probabilities": {
+          "claude-haiku-5-5": 0.037,
+          "deepseek-v4-pro": 0.1085,
+          "deepseek-v4.1-flash": 0.0119,
+          "gemini-4-argon": 0.0603,
+          "glm-5.3": 0.1139,
+          "glm-5.3-flash": 0.1066,
+          "gpt-5.6-luna": 0.0743,
+          "gpt-6-luna": 0.0184,
+          "grok-4.7": 0.054,
+          "hy3": 0.0978,
+          "hy4-flash": 0.069,
+          "kimi-k3.1-pro": 0.0335,
+          "mimo-v2.6-flash": 0.0823,
+          "qwen3.7-plus": 0.0783,
+          "qwen4-max": 0.0541
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1139,
+      "correct": true,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.1139,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4142,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.301,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0149,
+          "deepseek-v4-pro": 0.239,
+          "deepseek-v4.1-flash": 0.0035,
+          "gemini-4-argon": 0.0148,
+          "glm-5.3": 0.0263,
+          "glm-5.3-flash": 0.055,
+          "gpt-5.6-luna": 0.043,
+          "gpt-6-luna": 0.0039,
+          "grok-4.7": 0.0209,
+          "hy3": 0.0609,
+          "hy4-flash": 0.0228,
+          "kimi-k3.1-pro": 0.0288,
+          "mimo-v2.6-flash": 0.4142,
+          "qwen3.7-plus": 0.0302,
+          "qwen4-max": 0.0216
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4142,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4142,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5719,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.3589,
+        "probabilities": {
+          "claude-haiku-5-5": 0.017,
+          "deepseek-v4-pro": 0.5719,
+          "deepseek-v4.1-flash": 0.0086,
+          "gemini-4-argon": 0.0359,
+          "glm-5.3": 0.0234,
+          "glm-5.3-flash": 0.0253,
+          "gpt-5.6-luna": 0.0169,
+          "gpt-6-luna": 0.0052,
+          "grok-4.7": 0.0731,
+          "hy3": 0.0181,
+          "hy4-flash": 0.0387,
+          "kimi-k3.1-pro": 0.0261,
+          "mimo-v2.6-flash": 0.0494,
+          "qwen3.7-plus": 0.0576,
+          "qwen4-max": 0.0329
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5719,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5719,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1449,
+        "choice": "qwen4-max",
+        "confidence": 0.0777,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0888,
+          "deepseek-v4-pro": 0.0723,
+          "deepseek-v4.1-flash": 0.0098,
+          "gemini-4-argon": 0.0053,
+          "glm-5.3": 0.079,
+          "glm-5.3-flash": 0.1062,
+          "gpt-5.6-luna": 0.0661,
+          "gpt-6-luna": 0.0113,
+          "grok-4.7": 0.0993,
+          "hy3": 0.1099,
+          "hy4-flash": 0.0632,
+          "kimi-k3.1-pro": 0.027,
+          "mimo-v2.6-flash": 0.0415,
+          "qwen3.7-plus": 0.0753,
+          "qwen4-max": 0.1449
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1449,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1449,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3433,
+        "choice": "claude-haiku-5-5",
+        "confidence": 0.1734,
+        "probabilities": {
+          "claude-haiku-5-5": 0.3433,
+          "deepseek-v4-pro": 0.0327,
+          "deepseek-v4.1-flash": 0.0067,
+          "gemini-4-argon": 0.0043,
+          "glm-5.3": 0.0536,
+          "glm-5.3-flash": 0.0903,
+          "gpt-5.6-luna": 0.0814,
+          "gpt-6-luna": 0.0089,
+          "grok-4.7": 0.0764,
+          "hy3": 0.077,
+          "hy4-flash": 0.0575,
+          "kimi-k3.1-pro": 0.0261,
+          "mimo-v2.6-flash": 0.0335,
+          "qwen3.7-plus": 0.0505,
+          "qwen4-max": 0.0578
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3433,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3433,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1867,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.0868,
+        "probabilities": {
+          "claude-haiku-5-5": 0.1392,
+          "deepseek-v4-pro": 0.1867,
+          "deepseek-v4.1-flash": 0.0194,
+          "gemini-4-argon": 0.0069,
+          "glm-5.3": 0.0346,
+          "glm-5.3-flash": 0.0807,
+          "gpt-5.6-luna": 0.0638,
+          "gpt-6-luna": 0.009,
+          "grok-4.7": 0.0774,
+          "hy3": 0.0569,
+          "hy4-flash": 0.0437,
+          "kimi-k3.1-pro": 0.0601,
+          "mimo-v2.6-flash": 0.056,
+          "qwen3.7-plus": 0.0646,
+          "qwen4-max": 0.101
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1867,
+      "correct": true,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.1867,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1628,
+        "choice": "gpt-6-luna",
+        "confidence": 0.0798,
+        "probabilities": {
+          "claude-haiku-5-5": 0.081,
+          "deepseek-v4-pro": 0.1271,
+          "deepseek-v4.1-flash": 0.0297,
+          "gemini-4-argon": 0.0444,
+          "glm-5.3": 0.0251,
+          "glm-5.3-flash": 0.0268,
+          "gpt-5.6-luna": 0.1588,
+          "gpt-6-luna": 0.1628,
+          "grok-4.7": 0.0276,
+          "hy3": 0.0283,
+          "hy4-flash": 0.058,
+          "kimi-k3.1-pro": 0.0684,
+          "mimo-v2.6-flash": 0.0457,
+          "qwen3.7-plus": 0.0863,
+          "qwen4-max": 0.03
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1628,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1628,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2934,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.1347,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0957,
+          "deepseek-v4-pro": 0.1244,
+          "deepseek-v4.1-flash": 0.0226,
+          "gemini-4-argon": 0.0681,
+          "glm-5.3": 0.0165,
+          "glm-5.3-flash": 0.024,
+          "gpt-5.6-luna": 0.2934,
+          "gpt-6-luna": 0.0599,
+          "grok-4.7": 0.0237,
+          "hy3": 0.0237,
+          "hy4-flash": 0.0491,
+          "kimi-k3.1-pro": 0.0541,
+          "mimo-v2.6-flash": 0.0592,
+          "qwen3.7-plus": 0.0675,
+          "qwen4-max": 0.0183
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2934,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2934,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2135,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.069,
+        "probabilities": {
+          "claude-haiku-5-5": 0.073,
+          "deepseek-v4-pro": 0.2135,
+          "deepseek-v4.1-flash": 0.0515,
+          "gemini-4-argon": 0.0452,
+          "glm-5.3": 0.0187,
+          "glm-5.3-flash": 0.0307,
+          "gpt-5.6-luna": 0.0877,
+          "gpt-6-luna": 0.0896,
+          "grok-4.7": 0.0273,
+          "hy3": 0.0321,
+          "hy4-flash": 0.0833,
+          "kimi-k3.1-pro": 0.0608,
+          "mimo-v2.6-flash": 0.078,
+          "qwen3.7-plus": 0.0697,
+          "qwen4-max": 0.0389
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2135,
+      "correct": true,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.2135,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2473,
+        "choice": "glm-5.3",
+        "confidence": 0.1251,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0479,
+          "deepseek-v4-pro": 0.0308,
+          "deepseek-v4.1-flash": 0.0155,
+          "gemini-4-argon": 0.0309,
+          "glm-5.3": 0.2473,
+          "glm-5.3-flash": 0.1312,
+          "gpt-5.6-luna": 0.1225,
+          "gpt-6-luna": 0.0313,
+          "grok-4.7": 0.0667,
+          "hy3": 0.0405,
+          "hy4-flash": 0.1151,
+          "kimi-k3.1-pro": 0.0149,
+          "mimo-v2.6-flash": 0.0299,
+          "qwen3.7-plus": 0.0542,
+          "qwen4-max": 0.0213
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2473,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2473,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2245,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0936,
+        "probabilities": {
+          "claude-haiku-5-5": 0.057,
+          "deepseek-v4-pro": 0.0639,
+          "deepseek-v4.1-flash": 0.0212,
+          "gemini-4-argon": 0.0317,
+          "glm-5.3": 0.1303,
+          "glm-5.3-flash": 0.1135,
+          "gpt-5.6-luna": 0.2245,
+          "gpt-6-luna": 0.0283,
+          "grok-4.7": 0.0385,
+          "hy3": 0.0416,
+          "hy4-flash": 0.0927,
+          "kimi-k3.1-pro": 0.0297,
+          "mimo-v2.6-flash": 0.0368,
+          "qwen3.7-plus": 0.064,
+          "qwen4-max": 0.0264
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2245,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2245,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.6514,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4393,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0193,
+          "deepseek-v4-pro": 0.0162,
+          "deepseek-v4.1-flash": 0.0392,
+          "gemini-4-argon": 0.0166,
+          "glm-5.3": 0.0206,
+          "glm-5.3-flash": 0.0146,
+          "gpt-5.6-luna": 0.6514,
+          "gpt-6-luna": 0.0627,
+          "grok-4.7": 0.0257,
+          "hy3": 0.0252,
+          "hy4-flash": 0.0453,
+          "kimi-k3.1-pro": 0.0137,
+          "mimo-v2.6-flash": 0.0155,
+          "qwen3.7-plus": 0.0241,
+          "qwen4-max": 0.01
+        },
+        "type": "choice"
+      },
+      "confidence": 0.6514,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.6514,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1596,
+        "choice": "hy4-flash",
+        "confidence": 0.0533,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0532,
+          "deepseek-v4-pro": 0.0354,
+          "deepseek-v4.1-flash": 0.0247,
+          "gemini-4-argon": 0.0336,
+          "glm-5.3": 0.0567,
+          "glm-5.3-flash": 0.068,
+          "gpt-5.6-luna": 0.0713,
+          "gpt-6-luna": 0.0419,
+          "grok-4.7": 0.086,
+          "hy3": 0.0681,
+          "hy4-flash": 0.1596,
+          "kimi-k3.1-pro": 0.0303,
+          "mimo-v2.6-flash": 0.0689,
+          "qwen3.7-plus": 0.1488,
+          "qwen4-max": 0.0535
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1596,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1596,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1805,
+        "choice": "hy4-flash",
+        "confidence": 0.0759,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0451,
+          "deepseek-v4-pro": 0.0327,
+          "deepseek-v4.1-flash": 0.1503,
+          "gemini-4-argon": 0.0312,
+          "glm-5.3": 0.0443,
+          "glm-5.3-flash": 0.0869,
+          "gpt-5.6-luna": 0.0581,
+          "gpt-6-luna": 0.0204,
+          "grok-4.7": 0.0929,
+          "hy3": 0.0363,
+          "hy4-flash": 0.1805,
+          "kimi-k3.1-pro": 0.0277,
+          "mimo-v2.6-flash": 0.1037,
+          "qwen3.7-plus": 0.0497,
+          "qwen4-max": 0.0403
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1805,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1805,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2965,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.1083,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0393,
+          "deepseek-v4-pro": 0.0434,
+          "deepseek-v4.1-flash": 0.0264,
+          "gemini-4-argon": 0.0339,
+          "glm-5.3": 0.0255,
+          "glm-5.3-flash": 0.0455,
+          "gpt-5.6-luna": 0.2965,
+          "gpt-6-luna": 0.065,
+          "grok-4.7": 0.0727,
+          "hy3": 0.0533,
+          "hy4-flash": 0.0688,
+          "kimi-k3.1-pro": 0.0408,
+          "mimo-v2.6-flash": 0.0679,
+          "qwen3.7-plus": 0.0903,
+          "qwen4-max": 0.0308
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2965,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2965,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.7606,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.6379,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0042,
+          "deepseek-v4-pro": 0.7606,
+          "deepseek-v4.1-flash": 0.0027,
+          "gemini-4-argon": 0.1279,
+          "glm-5.3": 0.0097,
+          "glm-5.3-flash": 0.0156,
+          "gpt-5.6-luna": 0.0048,
+          "gpt-6-luna": 0.0008,
+          "grok-4.7": 0.0092,
+          "hy3": 0.0065,
+          "hy4-flash": 0.0202,
+          "kimi-k3.1-pro": 0.0145,
+          "mimo-v2.6-flash": 0.0076,
+          "qwen3.7-plus": 0.0087,
+          "qwen4-max": 0.0072
+        },
+        "type": "choice"
+      },
+      "confidence": 0.7606,
+      "correct": false,
+      "expected": "gemini-4-argon",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.7606,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.7606,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.6379,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0042,
+          "deepseek-v4-pro": 0.7606,
+          "deepseek-v4.1-flash": 0.0027,
+          "gemini-4-argon": 0.1279,
+          "glm-5.3": 0.0097,
+          "glm-5.3-flash": 0.0156,
+          "gpt-5.6-luna": 0.0048,
+          "gpt-6-luna": 0.0008,
+          "grok-4.7": 0.0092,
+          "hy3": 0.0065,
+          "hy4-flash": 0.0202,
+          "kimi-k3.1-pro": 0.0145,
+          "mimo-v2.6-flash": 0.0076,
+          "qwen3.7-plus": 0.0087,
+          "qwen4-max": 0.0072
+        },
+        "type": "choice"
+      },
+      "confidence": 0.7606,
+      "correct": false,
+      "expected": "gemini-4-argon",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.7606,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.7606,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.6379,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0042,
+          "deepseek-v4-pro": 0.7606,
+          "deepseek-v4.1-flash": 0.0027,
+          "gemini-4-argon": 0.1279,
+          "glm-5.3": 0.0097,
+          "glm-5.3-flash": 0.0156,
+          "gpt-5.6-luna": 0.0048,
+          "gpt-6-luna": 0.0008,
+          "grok-4.7": 0.0092,
+          "hy3": 0.0065,
+          "hy4-flash": 0.0202,
+          "kimi-k3.1-pro": 0.0145,
+          "mimo-v2.6-flash": 0.0076,
+          "qwen3.7-plus": 0.0087,
+          "qwen4-max": 0.0072
+        },
+        "type": "choice"
+      },
+      "confidence": 0.7606,
+      "correct": false,
+      "expected": "gemini-4-argon",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.7606,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5956,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.4391,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0098,
+          "deepseek-v4-pro": 0.5956,
+          "deepseek-v4.1-flash": 0.0028,
+          "gemini-4-argon": 0.0567,
+          "glm-5.3": 0.022,
+          "glm-5.3-flash": 0.1536,
+          "gpt-5.6-luna": 0.012,
+          "gpt-6-luna": 0.0018,
+          "grok-4.7": 0.0253,
+          "hy3": 0.0077,
+          "hy4-flash": 0.0201,
+          "kimi-k3.1-pro": 0.0286,
+          "mimo-v2.6-flash": 0.031,
+          "qwen3.7-plus": 0.0246,
+          "qwen4-max": 0.0084
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5956,
+      "correct": false,
+      "expected": "gemini-4-argon",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5956,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 1.0,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.9998,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0,
+          "deepseek-v4-pro": 1.0,
+          "deepseek-v4.1-flash": 0.0,
+          "gemini-4-argon": 0.0,
+          "glm-5.3": 0.0,
+          "glm-5.3-flash": 0.0,
+          "gpt-5.6-luna": 0.0,
+          "gpt-6-luna": 0.0,
+          "grok-4.7": 0.0,
+          "hy3": 0.0,
+          "hy4-flash": 0.0,
+          "kimi-k3.1-pro": 0.0,
+          "mimo-v2.6-flash": 0.0,
+          "qwen3.7-plus": 0.0,
+          "qwen4-max": 0.0
+        },
+        "type": "choice"
+      },
+      "confidence": 1.0,
+      "correct": false,
+      "expected": "gemini-4-argon",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 1.0,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4321,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.2743,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0146,
+          "deepseek-v4-pro": 0.4321,
+          "deepseek-v4.1-flash": 0.0077,
+          "gemini-4-argon": 0.1087,
+          "glm-5.3": 0.0198,
+          "glm-5.3-flash": 0.0935,
+          "gpt-5.6-luna": 0.0494,
+          "gpt-6-luna": 0.0037,
+          "grok-4.7": 0.0434,
+          "hy3": 0.0077,
+          "hy4-flash": 0.0336,
+          "kimi-k3.1-pro": 0.0119,
+          "mimo-v2.6-flash": 0.1122,
+          "qwen3.7-plus": 0.0448,
+          "qwen4-max": 0.0168
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4321,
+      "correct": false,
+      "expected": "gemini-4-argon",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4321,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1929,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.0954,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0894,
+          "deepseek-v4-pro": 0.0854,
+          "deepseek-v4.1-flash": 0.0215,
+          "gemini-4-argon": 0.0215,
+          "glm-5.3": 0.0141,
+          "glm-5.3-flash": 0.0868,
+          "gpt-5.6-luna": 0.0868,
+          "gpt-6-luna": 0.0205,
+          "grok-4.7": 0.0237,
+          "hy3": 0.0632,
+          "hy4-flash": 0.1198,
+          "kimi-k3.1-pro": 0.0341,
+          "mimo-v2.6-flash": 0.1929,
+          "qwen3.7-plus": 0.1132,
+          "qwen4-max": 0.0271
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1929,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1929,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1929,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.0954,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0894,
+          "deepseek-v4-pro": 0.0854,
+          "deepseek-v4.1-flash": 0.0215,
+          "gemini-4-argon": 0.0215,
+          "glm-5.3": 0.0141,
+          "glm-5.3-flash": 0.0868,
+          "gpt-5.6-luna": 0.0868,
+          "gpt-6-luna": 0.0205,
+          "grok-4.7": 0.0237,
+          "hy3": 0.0632,
+          "hy4-flash": 0.1198,
+          "kimi-k3.1-pro": 0.0341,
+          "mimo-v2.6-flash": 0.1929,
+          "qwen3.7-plus": 0.1132,
+          "qwen4-max": 0.0271
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1929,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1929,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1929,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.0954,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0894,
+          "deepseek-v4-pro": 0.0854,
+          "deepseek-v4.1-flash": 0.0215,
+          "gemini-4-argon": 0.0215,
+          "glm-5.3": 0.0141,
+          "glm-5.3-flash": 0.0868,
+          "gpt-5.6-luna": 0.0868,
+          "gpt-6-luna": 0.0205,
+          "grok-4.7": 0.0237,
+          "hy3": 0.0632,
+          "hy4-flash": 0.1198,
+          "kimi-k3.1-pro": 0.0341,
+          "mimo-v2.6-flash": 0.1929,
+          "qwen3.7-plus": 0.1132,
+          "qwen4-max": 0.0271
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1929,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1929,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2731,
+        "choice": "hy3",
+        "confidence": 0.1142,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0435,
+          "deepseek-v4-pro": 0.0421,
+          "deepseek-v4.1-flash": 0.0238,
+          "gemini-4-argon": 0.0163,
+          "glm-5.3": 0.0677,
+          "glm-5.3-flash": 0.1194,
+          "gpt-5.6-luna": 0.0648,
+          "gpt-6-luna": 0.0159,
+          "grok-4.7": 0.0239,
+          "hy3": 0.2731,
+          "hy4-flash": 0.0847,
+          "kimi-k3.1-pro": 0.0372,
+          "mimo-v2.6-flash": 0.0535,
+          "qwen3.7-plus": 0.0613,
+          "qwen4-max": 0.0727
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2731,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2731,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3406,
+        "choice": "hy3",
+        "confidence": 0.178,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0483,
+          "deepseek-v4-pro": 0.1359,
+          "deepseek-v4.1-flash": 0.0131,
+          "gemini-4-argon": 0.0133,
+          "glm-5.3": 0.0235,
+          "glm-5.3-flash": 0.0384,
+          "gpt-5.6-luna": 0.0795,
+          "gpt-6-luna": 0.0092,
+          "grok-4.7": 0.0232,
+          "hy3": 0.3406,
+          "hy4-flash": 0.0524,
+          "kimi-k3.1-pro": 0.0302,
+          "mimo-v2.6-flash": 0.0621,
+          "qwen3.7-plus": 0.0445,
+          "qwen4-max": 0.0857
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3406,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3406,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2474,
+        "choice": "hy3",
+        "confidence": 0.1139,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0406,
+          "deepseek-v4-pro": 0.0347,
+          "deepseek-v4.1-flash": 0.0224,
+          "gemini-4-argon": 0.0223,
+          "glm-5.3": 0.1186,
+          "glm-5.3-flash": 0.1344,
+          "gpt-5.6-luna": 0.0564,
+          "gpt-6-luna": 0.0159,
+          "grok-4.7": 0.026,
+          "hy3": 0.2474,
+          "hy4-flash": 0.0807,
+          "kimi-k3.1-pro": 0.0277,
+          "mimo-v2.6-flash": 0.0417,
+          "qwen3.7-plus": 0.0711,
+          "qwen4-max": 0.0601
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2474,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2474,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2135,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.0894,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0266,
+          "deepseek-v4-pro": 0.0582,
+          "deepseek-v4.1-flash": 0.0179,
+          "gemini-4-argon": 0.0163,
+          "glm-5.3": 0.0717,
+          "glm-5.3-flash": 0.1126,
+          "gpt-5.6-luna": 0.1043,
+          "gpt-6-luna": 0.0175,
+          "grok-4.7": 0.0479,
+          "hy3": 0.0445,
+          "hy4-flash": 0.0789,
+          "kimi-k3.1-pro": 0.0313,
+          "mimo-v2.6-flash": 0.0902,
+          "qwen3.7-plus": 0.2135,
+          "qwen4-max": 0.0687
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2135,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2135,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.307,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1564,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0172,
+          "deepseek-v4-pro": 0.0524,
+          "deepseek-v4.1-flash": 0.0136,
+          "gemini-4-argon": 0.0085,
+          "glm-5.3": 0.0266,
+          "glm-5.3-flash": 0.0474,
+          "gpt-5.6-luna": 0.1187,
+          "gpt-6-luna": 0.021,
+          "grok-4.7": 0.0452,
+          "hy3": 0.0399,
+          "hy4-flash": 0.0728,
+          "kimi-k3.1-pro": 0.0291,
+          "mimo-v2.6-flash": 0.1027,
+          "qwen3.7-plus": 0.307,
+          "qwen4-max": 0.098
+        },
+        "type": "choice"
+      },
+      "confidence": 0.307,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.307,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.224,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.1854,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0196,
+          "deepseek-v4-pro": 0.0421,
+          "deepseek-v4.1-flash": 0.0124,
+          "gemini-4-argon": 0.009,
+          "glm-5.3": 0.0204,
+          "glm-5.3-flash": 0.0283,
+          "gpt-5.6-luna": 0.0812,
+          "gpt-6-luna": 0.0125,
+          "grok-4.7": 0.0295,
+          "hy3": 0.0481,
+          "hy4-flash": 0.0537,
+          "kimi-k3.1-pro": 0.0186,
+          "mimo-v2.6-flash": 0.224,
+          "qwen3.7-plus": 0.1949,
+          "qwen4-max": 0.2058
+        },
+        "type": "choice"
+      },
+      "confidence": 0.224,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.224,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1687,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.0851,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0391,
+          "deepseek-v4-pro": 0.0462,
+          "deepseek-v4.1-flash": 0.0205,
+          "gemini-4-argon": 0.031,
+          "glm-5.3": 0.1464,
+          "glm-5.3-flash": 0.1382,
+          "gpt-5.6-luna": 0.0856,
+          "gpt-6-luna": 0.0195,
+          "grok-4.7": 0.0517,
+          "hy3": 0.0497,
+          "hy4-flash": 0.0946,
+          "kimi-k3.1-pro": 0.0191,
+          "mimo-v2.6-flash": 0.048,
+          "qwen3.7-plus": 0.1687,
+          "qwen4-max": 0.0417
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1687,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1687,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1572,
+        "choice": "glm-5.3-flash",
+        "confidence": 0.0836,
+        "probabilities": {
+          "claude-haiku-5-5": 0.042,
+          "deepseek-v4-pro": 0.0501,
+          "deepseek-v4.1-flash": 0.0271,
+          "gemini-4-argon": 0.0287,
+          "glm-5.3": 0.1431,
+          "glm-5.3-flash": 0.1572,
+          "gpt-5.6-luna": 0.0739,
+          "gpt-6-luna": 0.0129,
+          "grok-4.7": 0.0567,
+          "hy3": 0.0369,
+          "hy4-flash": 0.1063,
+          "kimi-k3.1-pro": 0.0242,
+          "mimo-v2.6-flash": 0.0588,
+          "qwen3.7-plus": 0.1454,
+          "qwen4-max": 0.0368
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1572,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1572,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1333,
+        "choice": "hy4-flash",
+        "confidence": 0.0432,
+        "probabilities": {
+          "claude-haiku-5-5": 0.058,
+          "deepseek-v4-pro": 0.0474,
+          "deepseek-v4.1-flash": 0.0445,
+          "gemini-4-argon": 0.0602,
+          "glm-5.3": 0.0355,
+          "glm-5.3-flash": 0.0354,
+          "gpt-5.6-luna": 0.1283,
+          "gpt-6-luna": 0.0684,
+          "grok-4.7": 0.0504,
+          "hy3": 0.0517,
+          "hy4-flash": 0.1333,
+          "kimi-k3.1-pro": 0.0325,
+          "mimo-v2.6-flash": 0.0762,
+          "qwen3.7-plus": 0.1314,
+          "qwen4-max": 0.0468
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1333,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1333,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3144,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1396,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0557,
+          "deepseek-v4-pro": 0.0284,
+          "deepseek-v4.1-flash": 0.0125,
+          "gemini-4-argon": 0.0592,
+          "glm-5.3": 0.047,
+          "glm-5.3-flash": 0.0534,
+          "gpt-5.6-luna": 0.0711,
+          "gpt-6-luna": 0.0166,
+          "grok-4.7": 0.0949,
+          "hy3": 0.0774,
+          "hy4-flash": 0.0874,
+          "kimi-k3.1-pro": 0.016,
+          "mimo-v2.6-flash": 0.0324,
+          "qwen3.7-plus": 0.3144,
+          "qwen4-max": 0.0335
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3144,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3144,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2986,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1421,
+        "probabilities": {
+          "claude-haiku-5-5": 0.038,
+          "deepseek-v4-pro": 0.0424,
+          "deepseek-v4.1-flash": 0.0128,
+          "gemini-4-argon": 0.1375,
+          "glm-5.3": 0.0598,
+          "glm-5.3-flash": 0.0558,
+          "gpt-5.6-luna": 0.0604,
+          "gpt-6-luna": 0.0163,
+          "grok-4.7": 0.0845,
+          "hy3": 0.0458,
+          "hy4-flash": 0.0789,
+          "kimi-k3.1-pro": 0.0159,
+          "mimo-v2.6-flash": 0.0257,
+          "qwen3.7-plus": 0.2986,
+          "qwen4-max": 0.0275
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2986,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2986,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2264,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.0861,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0867,
+          "deepseek-v4-pro": 0.0265,
+          "deepseek-v4.1-flash": 0.0119,
+          "gemini-4-argon": 0.0901,
+          "glm-5.3": 0.0526,
+          "glm-5.3-flash": 0.0563,
+          "gpt-5.6-luna": 0.078,
+          "gpt-6-luna": 0.0092,
+          "grok-4.7": 0.0676,
+          "hy3": 0.0875,
+          "hy4-flash": 0.0702,
+          "kimi-k3.1-pro": 0.057,
+          "mimo-v2.6-flash": 0.046,
+          "qwen3.7-plus": 0.2264,
+          "qwen4-max": 0.0339
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2264,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2264,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3031,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.2175,
+        "probabilities": {
+          "claude-haiku-5-5": 0.018,
+          "deepseek-v4-pro": 0.0231,
+          "deepseek-v4.1-flash": 0.0203,
+          "gemini-4-argon": 0.0137,
+          "glm-5.3": 0.0257,
+          "glm-5.3-flash": 0.0171,
+          "gpt-5.6-luna": 0.3031,
+          "gpt-6-luna": 0.0291,
+          "grok-4.7": 0.0697,
+          "hy3": 0.0216,
+          "hy4-flash": 0.1099,
+          "kimi-k3.1-pro": 0.0197,
+          "mimo-v2.6-flash": 0.029,
+          "qwen3.7-plus": 0.2462,
+          "qwen4-max": 0.0541
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3031,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3031,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3031,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.2175,
+        "probabilities": {
+          "claude-haiku-5-5": 0.018,
+          "deepseek-v4-pro": 0.0231,
+          "deepseek-v4.1-flash": 0.0203,
+          "gemini-4-argon": 0.0137,
+          "glm-5.3": 0.0257,
+          "glm-5.3-flash": 0.0171,
+          "gpt-5.6-luna": 0.3031,
+          "gpt-6-luna": 0.0291,
+          "grok-4.7": 0.0697,
+          "hy3": 0.0216,
+          "hy4-flash": 0.1099,
+          "kimi-k3.1-pro": 0.0197,
+          "mimo-v2.6-flash": 0.029,
+          "qwen3.7-plus": 0.2462,
+          "qwen4-max": 0.0541
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3031,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3031,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3031,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.2175,
+        "probabilities": {
+          "claude-haiku-5-5": 0.018,
+          "deepseek-v4-pro": 0.0231,
+          "deepseek-v4.1-flash": 0.0203,
+          "gemini-4-argon": 0.0137,
+          "glm-5.3": 0.0257,
+          "glm-5.3-flash": 0.0171,
+          "gpt-5.6-luna": 0.3031,
+          "gpt-6-luna": 0.0291,
+          "grok-4.7": 0.0697,
+          "hy3": 0.0216,
+          "hy4-flash": 0.1099,
+          "kimi-k3.1-pro": 0.0197,
+          "mimo-v2.6-flash": 0.029,
+          "qwen3.7-plus": 0.2462,
+          "qwen4-max": 0.0541
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3031,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3031,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2605,
+        "choice": "qwen4-max",
+        "confidence": 0.2275,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0251,
+          "deepseek-v4-pro": 0.0109,
+          "deepseek-v4.1-flash": 0.0123,
+          "gemini-4-argon": 0.0419,
+          "glm-5.3": 0.0177,
+          "glm-5.3-flash": 0.0136,
+          "gpt-5.6-luna": 0.2377,
+          "gpt-6-luna": 0.019,
+          "grok-4.7": 0.0361,
+          "hy3": 0.0377,
+          "hy4-flash": 0.0401,
+          "kimi-k3.1-pro": 0.0189,
+          "mimo-v2.6-flash": 0.0262,
+          "qwen3.7-plus": 0.2023,
+          "qwen4-max": 0.2605
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2605,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2605,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3957,
+        "choice": "qwen4-max",
+        "confidence": 0.3225,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0262,
+          "deepseek-v4-pro": 0.0086,
+          "deepseek-v4.1-flash": 0.0105,
+          "gemini-4-argon": 0.0246,
+          "glm-5.3": 0.011,
+          "glm-5.3-flash": 0.0091,
+          "gpt-5.6-luna": 0.1673,
+          "gpt-6-luna": 0.0111,
+          "grok-4.7": 0.0192,
+          "hy3": 0.0409,
+          "hy4-flash": 0.0261,
+          "kimi-k3.1-pro": 0.0104,
+          "mimo-v2.6-flash": 0.0164,
+          "qwen3.7-plus": 0.2229,
+          "qwen4-max": 0.3957
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3957,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3957,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.272,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.2025,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0295,
+          "deepseek-v4-pro": 0.0115,
+          "deepseek-v4.1-flash": 0.0165,
+          "gemini-4-argon": 0.0219,
+          "glm-5.3": 0.028,
+          "glm-5.3-flash": 0.0202,
+          "gpt-5.6-luna": 0.1669,
+          "gpt-6-luna": 0.0178,
+          "grok-4.7": 0.0388,
+          "hy3": 0.0486,
+          "hy4-flash": 0.0625,
+          "kimi-k3.1-pro": 0.0162,
+          "mimo-v2.6-flash": 0.0291,
+          "qwen3.7-plus": 0.272,
+          "qwen4-max": 0.2205
+        },
+        "type": "choice"
+      },
+      "confidence": 0.272,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.272,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3116,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.2242,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0116,
+          "deepseek-v4-pro": 0.0119,
+          "deepseek-v4.1-flash": 0.0069,
+          "gemini-4-argon": 0.105,
+          "glm-5.3": 0.0198,
+          "glm-5.3-flash": 0.0146,
+          "gpt-5.6-luna": 0.0656,
+          "gpt-6-luna": 0.0066,
+          "grok-4.7": 0.0339,
+          "hy3": 0.0309,
+          "hy4-flash": 0.072,
+          "kimi-k3.1-pro": 0.0078,
+          "mimo-v2.6-flash": 0.1881,
+          "qwen3.7-plus": 0.3116,
+          "qwen4-max": 0.1137
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3116,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3116,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3757,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.2469,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0077,
+          "deepseek-v4-pro": 0.0092,
+          "deepseek-v4.1-flash": 0.0085,
+          "gemini-4-argon": 0.1314,
+          "glm-5.3": 0.0228,
+          "glm-5.3-flash": 0.0195,
+          "gpt-5.6-luna": 0.1138,
+          "gpt-6-luna": 0.0071,
+          "grok-4.7": 0.0355,
+          "hy3": 0.0277,
+          "hy4-flash": 0.0505,
+          "kimi-k3.1-pro": 0.0067,
+          "mimo-v2.6-flash": 0.107,
+          "qwen3.7-plus": 0.3757,
+          "qwen4-max": 0.077
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3757,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3757,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4501,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.3335,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0087,
+          "deepseek-v4-pro": 0.0066,
+          "deepseek-v4.1-flash": 0.0049,
+          "gemini-4-argon": 0.1147,
+          "glm-5.3": 0.0134,
+          "glm-5.3-flash": 0.0075,
+          "gpt-5.6-luna": 0.0449,
+          "gpt-6-luna": 0.0042,
+          "grok-4.7": 0.0249,
+          "hy3": 0.0212,
+          "hy4-flash": 0.0475,
+          "kimi-k3.1-pro": 0.0049,
+          "mimo-v2.6-flash": 0.4501,
+          "qwen3.7-plus": 0.1728,
+          "qwen4-max": 0.0737
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4501,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4501,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1768,
+        "choice": "hy4-flash",
+        "confidence": 0.089,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0226,
+          "deepseek-v4-pro": 0.0365,
+          "deepseek-v4.1-flash": 0.0522,
+          "gemini-4-argon": 0.0143,
+          "glm-5.3": 0.0719,
+          "glm-5.3-flash": 0.1392,
+          "gpt-5.6-luna": 0.106,
+          "gpt-6-luna": 0.0155,
+          "grok-4.7": 0.0308,
+          "hy3": 0.0789,
+          "hy4-flash": 0.1768,
+          "kimi-k3.1-pro": 0.0378,
+          "mimo-v2.6-flash": 0.0503,
+          "qwen3.7-plus": 0.1269,
+          "qwen4-max": 0.0403
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1768,
+      "correct": false,
+      "expected": "kimi-k3.1-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1768,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1727,
+        "choice": "hy4-flash",
+        "confidence": 0.0919,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0226,
+          "deepseek-v4-pro": 0.0518,
+          "deepseek-v4.1-flash": 0.0446,
+          "gemini-4-argon": 0.0127,
+          "glm-5.3": 0.0586,
+          "glm-5.3-flash": 0.1092,
+          "gpt-5.6-luna": 0.1202,
+          "gpt-6-luna": 0.0147,
+          "grok-4.7": 0.0257,
+          "hy3": 0.0818,
+          "hy4-flash": 0.1727,
+          "kimi-k3.1-pro": 0.0382,
+          "mimo-v2.6-flash": 0.0597,
+          "qwen3.7-plus": 0.1513,
+          "qwen4-max": 0.0363
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1727,
+      "correct": false,
+      "expected": "kimi-k3.1-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1727,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1828,
+        "choice": "hy4-flash",
+        "confidence": 0.0857,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0219,
+          "deepseek-v4-pro": 0.0658,
+          "deepseek-v4.1-flash": 0.0696,
+          "gemini-4-argon": 0.0109,
+          "glm-5.3": 0.0662,
+          "glm-5.3-flash": 0.1144,
+          "gpt-5.6-luna": 0.0869,
+          "gpt-6-luna": 0.0161,
+          "grok-4.7": 0.0194,
+          "hy3": 0.111,
+          "hy4-flash": 0.1828,
+          "kimi-k3.1-pro": 0.0418,
+          "mimo-v2.6-flash": 0.0505,
+          "qwen3.7-plus": 0.1078,
+          "qwen4-max": 0.0349
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1828,
+      "correct": false,
+      "expected": "kimi-k3.1-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1828,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2154,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1369,
+        "probabilities": {
+          "claude-haiku-5-5": 0.024,
+          "deepseek-v4-pro": 0.0189,
+          "deepseek-v4.1-flash": 0.0182,
+          "gemini-4-argon": 0.0261,
+          "glm-5.3": 0.1899,
+          "glm-5.3-flash": 0.1079,
+          "gpt-5.6-luna": 0.1031,
+          "gpt-6-luna": 0.0175,
+          "grok-4.7": 0.0319,
+          "hy3": 0.0379,
+          "hy4-flash": 0.1081,
+          "kimi-k3.1-pro": 0.0245,
+          "mimo-v2.6-flash": 0.0472,
+          "qwen3.7-plus": 0.2154,
+          "qwen4-max": 0.0294
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2154,
+      "correct": false,
+      "expected": "kimi-k3.1-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2154,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.343,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1896,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0242,
+          "deepseek-v4-pro": 0.0168,
+          "deepseek-v4.1-flash": 0.0145,
+          "gemini-4-argon": 0.0236,
+          "glm-5.3": 0.1464,
+          "glm-5.3-flash": 0.08,
+          "gpt-5.6-luna": 0.0754,
+          "gpt-6-luna": 0.0135,
+          "grok-4.7": 0.0323,
+          "hy3": 0.0392,
+          "hy4-flash": 0.0993,
+          "kimi-k3.1-pro": 0.0202,
+          "mimo-v2.6-flash": 0.0437,
+          "qwen3.7-plus": 0.343,
+          "qwen4-max": 0.0279
+        },
+        "type": "choice"
+      },
+      "confidence": 0.343,
+      "correct": false,
+      "expected": "kimi-k3.1-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.343,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2392,
+        "choice": "glm-5.3",
+        "confidence": 0.1421,
+        "probabilities": {
+          "claude-haiku-5-5": 0.028,
+          "deepseek-v4-pro": 0.0183,
+          "deepseek-v4.1-flash": 0.0177,
+          "gemini-4-argon": 0.0216,
+          "glm-5.3": 0.2392,
+          "glm-5.3-flash": 0.118,
+          "gpt-5.6-luna": 0.0858,
+          "gpt-6-luna": 0.0164,
+          "grok-4.7": 0.0286,
+          "hy3": 0.0441,
+          "hy4-flash": 0.1299,
+          "kimi-k3.1-pro": 0.0231,
+          "mimo-v2.6-flash": 0.0457,
+          "qwen3.7-plus": 0.1549,
+          "qwen4-max": 0.0288
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2392,
+      "correct": false,
+      "expected": "kimi-k3.1-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2392,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2152,
+        "choice": "hy4-flash",
+        "confidence": 0.0677,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0675,
+          "deepseek-v4-pro": 0.0379,
+          "deepseek-v4.1-flash": 0.0354,
+          "gemini-4-argon": 0.0361,
+          "glm-5.3": 0.0363,
+          "glm-5.3-flash": 0.0436,
+          "gpt-5.6-luna": 0.0562,
+          "gpt-6-luna": 0.0353,
+          "grok-4.7": 0.0475,
+          "hy3": 0.1211,
+          "hy4-flash": 0.2152,
+          "kimi-k3.1-pro": 0.0418,
+          "mimo-v2.6-flash": 0.0557,
+          "qwen3.7-plus": 0.08,
+          "qwen4-max": 0.0904
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2152,
+      "correct": false,
+      "expected": "claude-haiku-5-5",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2152,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2152,
+        "choice": "hy4-flash",
+        "confidence": 0.0677,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0675,
+          "deepseek-v4-pro": 0.0379,
+          "deepseek-v4.1-flash": 0.0354,
+          "gemini-4-argon": 0.0361,
+          "glm-5.3": 0.0363,
+          "glm-5.3-flash": 0.0436,
+          "gpt-5.6-luna": 0.0562,
+          "gpt-6-luna": 0.0353,
+          "grok-4.7": 0.0475,
+          "hy3": 0.1211,
+          "hy4-flash": 0.2152,
+          "kimi-k3.1-pro": 0.0418,
+          "mimo-v2.6-flash": 0.0557,
+          "qwen3.7-plus": 0.08,
+          "qwen4-max": 0.0904
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2152,
+      "correct": false,
+      "expected": "claude-haiku-5-5",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2152,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2152,
+        "choice": "hy4-flash",
+        "confidence": 0.0677,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0675,
+          "deepseek-v4-pro": 0.0379,
+          "deepseek-v4.1-flash": 0.0354,
+          "gemini-4-argon": 0.0361,
+          "glm-5.3": 0.0363,
+          "glm-5.3-flash": 0.0436,
+          "gpt-5.6-luna": 0.0562,
+          "gpt-6-luna": 0.0353,
+          "grok-4.7": 0.0475,
+          "hy3": 0.1211,
+          "hy4-flash": 0.2152,
+          "kimi-k3.1-pro": 0.0418,
+          "mimo-v2.6-flash": 0.0557,
+          "qwen3.7-plus": 0.08,
+          "qwen4-max": 0.0904
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2152,
+      "correct": false,
+      "expected": "claude-haiku-5-5",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2152,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.165,
+        "choice": "gpt-6-luna",
+        "confidence": 0.0839,
+        "probabilities": {
+          "claude-haiku-5-5": 0.1163,
+          "deepseek-v4-pro": 0.0233,
+          "deepseek-v4.1-flash": 0.011,
+          "gemini-4-argon": 0.0351,
+          "glm-5.3": 0.0308,
+          "glm-5.3-flash": 0.0379,
+          "gpt-5.6-luna": 0.0972,
+          "gpt-6-luna": 0.165,
+          "grok-4.7": 0.0528,
+          "hy3": 0.0485,
+          "hy4-flash": 0.1115,
+          "kimi-k3.1-pro": 0.0282,
+          "mimo-v2.6-flash": 0.1362,
+          "qwen3.7-plus": 0.0755,
+          "qwen4-max": 0.0305
+        },
+        "type": "choice"
+      },
+      "confidence": 0.165,
+      "correct": false,
+      "expected": "claude-haiku-5-5",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.165,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1565,
+        "choice": "gpt-6-luna",
+        "confidence": 0.0904,
+        "probabilities": {
+          "claude-haiku-5-5": 0.1523,
+          "deepseek-v4-pro": 0.0199,
+          "deepseek-v4.1-flash": 0.0135,
+          "gemini-4-argon": 0.0343,
+          "glm-5.3": 0.031,
+          "glm-5.3-flash": 0.0348,
+          "gpt-5.6-luna": 0.1456,
+          "gpt-6-luna": 0.1565,
+          "grok-4.7": 0.0622,
+          "hy3": 0.0587,
+          "hy4-flash": 0.1148,
+          "kimi-k3.1-pro": 0.0311,
+          "mimo-v2.6-flash": 0.0559,
+          "qwen3.7-plus": 0.0599,
+          "qwen4-max": 0.0297
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1565,
+      "correct": false,
+      "expected": "claude-haiku-5-5",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1565,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3985,
+        "choice": "gpt-6-luna",
+        "confidence": 0.2522,
+        "probabilities": {
+          "claude-haiku-5-5": 0.1904,
+          "deepseek-v4-pro": 0.011,
+          "deepseek-v4.1-flash": 0.0101,
+          "gemini-4-argon": 0.0337,
+          "glm-5.3": 0.02,
+          "glm-5.3-flash": 0.0174,
+          "gpt-5.6-luna": 0.0541,
+          "gpt-6-luna": 0.3985,
+          "grok-4.7": 0.0337,
+          "hy3": 0.0255,
+          "hy4-flash": 0.0615,
+          "kimi-k3.1-pro": 0.017,
+          "mimo-v2.6-flash": 0.0333,
+          "qwen3.7-plus": 0.0782,
+          "qwen4-max": 0.0154
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3985,
+      "correct": false,
+      "expected": "claude-haiku-5-5",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3985,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1898,
+        "choice": "hy4-flash",
+        "confidence": 0.0995,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0269,
+          "deepseek-v4-pro": 0.013,
+          "deepseek-v4.1-flash": 0.0264,
+          "gemini-4-argon": 0.0134,
+          "glm-5.3": 0.0902,
+          "glm-5.3-flash": 0.1342,
+          "gpt-5.6-luna": 0.0975,
+          "gpt-6-luna": 0.0966,
+          "grok-4.7": 0.0674,
+          "hy3": 0.0542,
+          "hy4-flash": 0.1898,
+          "kimi-k3.1-pro": 0.0136,
+          "mimo-v2.6-flash": 0.0408,
+          "qwen3.7-plus": 0.1019,
+          "qwen4-max": 0.0341
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1898,
+      "correct": false,
+      "expected": "gpt-6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1898,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1599,
+        "choice": "grok-4.7",
+        "confidence": 0.1055,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0395,
+          "deepseek-v4-pro": 0.0136,
+          "deepseek-v4.1-flash": 0.0325,
+          "gemini-4-argon": 0.0155,
+          "glm-5.3": 0.0431,
+          "glm-5.3-flash": 0.0967,
+          "gpt-5.6-luna": 0.1544,
+          "gpt-6-luna": 0.1341,
+          "grok-4.7": 0.1599,
+          "hy3": 0.0498,
+          "hy4-flash": 0.1286,
+          "kimi-k3.1-pro": 0.014,
+          "mimo-v2.6-flash": 0.0326,
+          "qwen3.7-plus": 0.0595,
+          "qwen4-max": 0.0263
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1599,
+      "correct": false,
+      "expected": "gpt-6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1599,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2091,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.1161,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0236,
+          "deepseek-v4-pro": 0.0252,
+          "deepseek-v4.1-flash": 0.093,
+          "gemini-4-argon": 0.0132,
+          "glm-5.3": 0.0252,
+          "glm-5.3-flash": 0.025,
+          "gpt-5.6-luna": 0.2091,
+          "gpt-6-luna": 0.1854,
+          "grok-4.7": 0.0382,
+          "hy3": 0.0406,
+          "hy4-flash": 0.0981,
+          "kimi-k3.1-pro": 0.0347,
+          "mimo-v2.6-flash": 0.0671,
+          "qwen3.7-plus": 0.0865,
+          "qwen4-max": 0.0349
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2091,
+      "correct": false,
+      "expected": "gpt-6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2091,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1633,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.0726,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0483,
+          "deepseek-v4-pro": 0.023,
+          "deepseek-v4.1-flash": 0.0266,
+          "gemini-4-argon": 0.0376,
+          "glm-5.3": 0.0378,
+          "glm-5.3-flash": 0.0776,
+          "gpt-5.6-luna": 0.1204,
+          "gpt-6-luna": 0.0754,
+          "grok-4.7": 0.034,
+          "hy3": 0.062,
+          "hy4-flash": 0.1523,
+          "kimi-k3.1-pro": 0.0203,
+          "mimo-v2.6-flash": 0.0735,
+          "qwen3.7-plus": 0.1633,
+          "qwen4-max": 0.0477
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1633,
+      "correct": false,
+      "expected": "gpt-6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1633,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3215,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.152,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0208,
+          "deepseek-v4-pro": 0.0269,
+          "deepseek-v4.1-flash": 0.0369,
+          "gemini-4-argon": 0.0193,
+          "glm-5.3": 0.0336,
+          "glm-5.3-flash": 0.0823,
+          "gpt-5.6-luna": 0.114,
+          "gpt-6-luna": 0.0387,
+          "grok-4.7": 0.0292,
+          "hy3": 0.0382,
+          "hy4-flash": 0.1105,
+          "kimi-k3.1-pro": 0.022,
+          "mimo-v2.6-flash": 0.0676,
+          "qwen3.7-plus": 0.3215,
+          "qwen4-max": 0.0384
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3215,
+      "correct": false,
+      "expected": "gpt-6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3215,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4194,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.2416,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0197,
+          "deepseek-v4-pro": 0.0259,
+          "deepseek-v4.1-flash": 0.0522,
+          "gemini-4-argon": 0.026,
+          "glm-5.3": 0.0087,
+          "glm-5.3-flash": 0.012,
+          "gpt-5.6-luna": 0.4194,
+          "gpt-6-luna": 0.1205,
+          "grok-4.7": 0.0204,
+          "hy3": 0.0318,
+          "hy4-flash": 0.0611,
+          "kimi-k3.1-pro": 0.0182,
+          "mimo-v2.6-flash": 0.0521,
+          "qwen3.7-plus": 0.1063,
+          "qwen4-max": 0.0258
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4194,
+      "correct": false,
+      "expected": "gpt-6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4194,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1806,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0749,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0435,
+          "deepseek-v4-pro": 0.0846,
+          "deepseek-v4.1-flash": 0.0633,
+          "gemini-4-argon": 0.0273,
+          "glm-5.3": 0.0239,
+          "glm-5.3-flash": 0.0522,
+          "gpt-5.6-luna": 0.1806,
+          "gpt-6-luna": 0.0634,
+          "grok-4.7": 0.022,
+          "hy3": 0.0564,
+          "hy4-flash": 0.0749,
+          "kimi-k3.1-pro": 0.057,
+          "mimo-v2.6-flash": 0.054,
+          "qwen3.7-plus": 0.1701,
+          "qwen4-max": 0.0269
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1806,
+      "correct": false,
+      "expected": "hy3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1806,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1806,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0749,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0435,
+          "deepseek-v4-pro": 0.0846,
+          "deepseek-v4.1-flash": 0.0633,
+          "gemini-4-argon": 0.0273,
+          "glm-5.3": 0.0239,
+          "glm-5.3-flash": 0.0522,
+          "gpt-5.6-luna": 0.1806,
+          "gpt-6-luna": 0.0634,
+          "grok-4.7": 0.022,
+          "hy3": 0.0564,
+          "hy4-flash": 0.0749,
+          "kimi-k3.1-pro": 0.057,
+          "mimo-v2.6-flash": 0.054,
+          "qwen3.7-plus": 0.1701,
+          "qwen4-max": 0.0269
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1806,
+      "correct": false,
+      "expected": "hy3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1806,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1806,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0749,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0435,
+          "deepseek-v4-pro": 0.0846,
+          "deepseek-v4.1-flash": 0.0633,
+          "gemini-4-argon": 0.0273,
+          "glm-5.3": 0.0239,
+          "glm-5.3-flash": 0.0522,
+          "gpt-5.6-luna": 0.1806,
+          "gpt-6-luna": 0.0634,
+          "grok-4.7": 0.022,
+          "hy3": 0.0564,
+          "hy4-flash": 0.0749,
+          "kimi-k3.1-pro": 0.057,
+          "mimo-v2.6-flash": 0.054,
+          "qwen3.7-plus": 0.1701,
+          "qwen4-max": 0.0269
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1806,
+      "correct": false,
+      "expected": "hy3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1806,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3693,
+        "choice": "hy3",
+        "confidence": 0.3569,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0144,
+          "deepseek-v4-pro": 0.0135,
+          "deepseek-v4.1-flash": 0.0022,
+          "gemini-4-argon": 0.0116,
+          "glm-5.3": 0.0026,
+          "glm-5.3-flash": 0.0031,
+          "gpt-5.6-luna": 0.0228,
+          "gpt-6-luna": 0.0675,
+          "grok-4.7": 0.1548,
+          "hy3": 0.3693,
+          "hy4-flash": 0.0303,
+          "kimi-k3.1-pro": 0.0094,
+          "mimo-v2.6-flash": 0.0052,
+          "qwen3.7-plus": 0.2772,
+          "qwen4-max": 0.016
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3693,
+      "correct": true,
+      "expected": "hy3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3693,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4427,
+        "choice": "hy3",
+        "confidence": 0.3647,
+        "probabilities": {
+          "claude-haiku-5-5": 0.017,
+          "deepseek-v4-pro": 0.02,
+          "deepseek-v4.1-flash": 0.0016,
+          "gemini-4-argon": 0.0068,
+          "glm-5.3": 0.0023,
+          "glm-5.3-flash": 0.0024,
+          "gpt-5.6-luna": 0.041,
+          "gpt-6-luna": 0.0817,
+          "grok-4.7": 0.1508,
+          "hy3": 0.4427,
+          "hy4-flash": 0.0159,
+          "kimi-k3.1-pro": 0.0159,
+          "mimo-v2.6-flash": 0.004,
+          "qwen3.7-plus": 0.1863,
+          "qwen4-max": 0.0116
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4427,
+      "correct": true,
+      "expected": "hy3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.4427,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2848,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.2053,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0313,
+          "deepseek-v4-pro": 0.0425,
+          "deepseek-v4.1-flash": 0.0078,
+          "gemini-4-argon": 0.0163,
+          "glm-5.3": 0.009,
+          "glm-5.3-flash": 0.0108,
+          "gpt-5.6-luna": 0.0361,
+          "gpt-6-luna": 0.1183,
+          "grok-4.7": 0.1213,
+          "hy3": 0.2019,
+          "hy4-flash": 0.0555,
+          "kimi-k3.1-pro": 0.0249,
+          "mimo-v2.6-flash": 0.0117,
+          "qwen3.7-plus": 0.2848,
+          "qwen4-max": 0.0279
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2848,
+      "correct": false,
+      "expected": "hy3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2848,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3469,
+        "choice": "hy4-flash",
+        "confidence": 0.2705,
+        "probabilities": {
+          "claude-haiku-5-5": 0.029,
+          "deepseek-v4-pro": 0.0091,
+          "deepseek-v4.1-flash": 0.0226,
+          "gemini-4-argon": 0.0157,
+          "glm-5.3": 0.0117,
+          "glm-5.3-flash": 0.0161,
+          "gpt-5.6-luna": 0.2757,
+          "gpt-6-luna": 0.0728,
+          "grok-4.7": 0.0052,
+          "hy3": 0.0441,
+          "hy4-flash": 0.3469,
+          "kimi-k3.1-pro": 0.0191,
+          "mimo-v2.6-flash": 0.0352,
+          "qwen3.7-plus": 0.0618,
+          "qwen4-max": 0.0351
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3469,
+      "correct": true,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 1.0,
+        "mean_confidence": 0.3469,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4052,
+        "choice": "gemini-4-argon",
+        "confidence": 0.24,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0147,
+          "deepseek-v4-pro": 0.0283,
+          "deepseek-v4.1-flash": 0.0202,
+          "gemini-4-argon": 0.4052,
+          "glm-5.3": 0.0772,
+          "glm-5.3-flash": 0.0624,
+          "gpt-5.6-luna": 0.0835,
+          "gpt-6-luna": 0.0177,
+          "grok-4.7": 0.0275,
+          "hy3": 0.0178,
+          "hy4-flash": 0.1134,
+          "kimi-k3.1-pro": 0.0104,
+          "mimo-v2.6-flash": 0.0139,
+          "qwen3.7-plus": 0.0964,
+          "qwen4-max": 0.0113
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4052,
+      "correct": false,
+      "expected": "hy4-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4052,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 1.0,
+        "choice": "gpt-5.6-luna",
+        "confidence": 1.0,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0,
+          "deepseek-v4-pro": 0.0,
+          "deepseek-v4.1-flash": 0.0,
+          "gemini-4-argon": 0.0,
+          "glm-5.3": 0.0,
+          "glm-5.3-flash": 0.0,
+          "gpt-5.6-luna": 1.0,
+          "gpt-6-luna": 0.0,
+          "grok-4.7": 0.0,
+          "hy3": 0.0,
+          "hy4-flash": 0.0,
+          "kimi-k3.1-pro": 0.0,
+          "mimo-v2.6-flash": 0.0,
+          "qwen3.7-plus": 0.0,
+          "qwen4-max": 0.0
+        },
+        "type": "choice"
+      },
+      "confidence": 1.0,
+      "correct": false,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 1.0,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.9559,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.8963,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0087,
+          "deepseek-v4-pro": 0.005,
+          "deepseek-v4.1-flash": 0.0004,
+          "gemini-4-argon": 0.0034,
+          "glm-5.3": 0.0012,
+          "glm-5.3-flash": 0.0009,
+          "gpt-5.6-luna": 0.9559,
+          "gpt-6-luna": 0.0015,
+          "grok-4.7": 0.0014,
+          "hy3": 0.0013,
+          "hy4-flash": 0.0003,
+          "kimi-k3.1-pro": 0.0039,
+          "mimo-v2.6-flash": 0.01,
+          "qwen3.7-plus": 0.0025,
+          "qwen4-max": 0.0035
+        },
+        "type": "choice"
+      },
+      "confidence": 0.9559,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.9559,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2155,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1132,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0344,
+          "deepseek-v4-pro": 0.023,
+          "deepseek-v4.1-flash": 0.0208,
+          "gemini-4-argon": 0.0147,
+          "glm-5.3": 0.0383,
+          "glm-5.3-flash": 0.0446,
+          "gpt-5.6-luna": 0.1513,
+          "gpt-6-luna": 0.0146,
+          "grok-4.7": 0.0557,
+          "hy3": 0.0593,
+          "hy4-flash": 0.097,
+          "kimi-k3.1-pro": 0.0264,
+          "mimo-v2.6-flash": 0.0876,
+          "qwen3.7-plus": 0.2155,
+          "qwen4-max": 0.117
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2155,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2155,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2309,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.1233,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0179,
+          "deepseek-v4-pro": 0.0308,
+          "deepseek-v4.1-flash": 0.0281,
+          "gemini-4-argon": 0.0064,
+          "glm-5.3": 0.0483,
+          "glm-5.3-flash": 0.0777,
+          "gpt-5.6-luna": 0.2309,
+          "gpt-6-luna": 0.0511,
+          "grok-4.7": 0.0319,
+          "hy3": 0.0882,
+          "hy4-flash": 0.0772,
+          "kimi-k3.1-pro": 0.0123,
+          "mimo-v2.6-flash": 0.0345,
+          "qwen3.7-plus": 0.1233,
+          "qwen4-max": 0.1413
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2309,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2309,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8598,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.7604,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0497,
+          "deepseek-v4-pro": 0.052,
+          "deepseek-v4.1-flash": 0.0021,
+          "gemini-4-argon": 0.0025,
+          "glm-5.3": 0.0018,
+          "glm-5.3-flash": 0.0016,
+          "gpt-5.6-luna": 0.8598,
+          "gpt-6-luna": 0.0032,
+          "grok-4.7": 0.0027,
+          "hy3": 0.0015,
+          "hy4-flash": 0.0062,
+          "kimi-k3.1-pro": 0.0033,
+          "mimo-v2.6-flash": 0.0041,
+          "qwen3.7-plus": 0.0069,
+          "qwen4-max": 0.0027
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8598,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8598,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2159,
+        "choice": "glm-5.3-flash",
+        "confidence": 0.1451,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0263,
+          "deepseek-v4-pro": 0.1118,
+          "deepseek-v4.1-flash": 0.0119,
+          "gemini-4-argon": 0.0393,
+          "glm-5.3": 0.2154,
+          "glm-5.3-flash": 0.2159,
+          "gpt-5.6-luna": 0.0991,
+          "gpt-6-luna": 0.0189,
+          "grok-4.7": 0.0351,
+          "hy3": 0.0268,
+          "hy4-flash": 0.0765,
+          "kimi-k3.1-pro": 0.0237,
+          "mimo-v2.6-flash": 0.0302,
+          "qwen3.7-plus": 0.0521,
+          "qwen4-max": 0.017
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2159,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2159,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1987,
+        "choice": "hy4-flash",
+        "confidence": 0.143,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0394,
+          "deepseek-v4-pro": 0.0207,
+          "deepseek-v4.1-flash": 0.0426,
+          "gemini-4-argon": 0.0091,
+          "glm-5.3": 0.1839,
+          "glm-5.3-flash": 0.1536,
+          "gpt-5.6-luna": 0.0852,
+          "gpt-6-luna": 0.0196,
+          "grok-4.7": 0.0382,
+          "hy3": 0.0598,
+          "hy4-flash": 0.1987,
+          "kimi-k3.1-pro": 0.0161,
+          "mimo-v2.6-flash": 0.0153,
+          "qwen3.7-plus": 0.0982,
+          "qwen4-max": 0.0196
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1987,
+      "correct": false,
+      "expected": "deepseek-v4-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1987,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.7606,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.6379,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0042,
+          "deepseek-v4-pro": 0.7606,
+          "deepseek-v4.1-flash": 0.0027,
+          "gemini-4-argon": 0.1279,
+          "glm-5.3": 0.0097,
+          "glm-5.3-flash": 0.0156,
+          "gpt-5.6-luna": 0.0048,
+          "gpt-6-luna": 0.0008,
+          "grok-4.7": 0.0092,
+          "hy3": 0.0065,
+          "hy4-flash": 0.0202,
+          "kimi-k3.1-pro": 0.0145,
+          "mimo-v2.6-flash": 0.0076,
+          "qwen3.7-plus": 0.0087,
+          "qwen4-max": 0.0072
+        },
+        "type": "choice"
+      },
+      "confidence": 0.7606,
+      "correct": false,
+      "expected": "gemini-4-argon",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.7606,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2268,
+        "choice": "hy3",
+        "confidence": 0.1311,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0481,
+          "deepseek-v4-pro": 0.0808,
+          "deepseek-v4.1-flash": 0.1283,
+          "gemini-4-argon": 0.0091,
+          "glm-5.3": 0.0095,
+          "glm-5.3-flash": 0.0519,
+          "gpt-5.6-luna": 0.1699,
+          "gpt-6-luna": 0.017,
+          "grok-4.7": 0.0176,
+          "hy3": 0.2268,
+          "hy4-flash": 0.035,
+          "kimi-k3.1-pro": 0.0542,
+          "mimo-v2.6-flash": 0.0703,
+          "qwen3.7-plus": 0.0478,
+          "qwen4-max": 0.0335
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2268,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2268,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3624,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1767,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0538,
+          "deepseek-v4-pro": 0.0218,
+          "deepseek-v4.1-flash": 0.0178,
+          "gemini-4-argon": 0.0226,
+          "glm-5.3": 0.0522,
+          "glm-5.3-flash": 0.0348,
+          "gpt-5.6-luna": 0.1248,
+          "gpt-6-luna": 0.043,
+          "grok-4.7": 0.0255,
+          "hy3": 0.0363,
+          "hy4-flash": 0.0794,
+          "kimi-k3.1-pro": 0.0179,
+          "mimo-v2.6-flash": 0.0687,
+          "qwen3.7-plus": 0.3624,
+          "qwen4-max": 0.039
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3624,
+      "correct": false,
+      "expected": "glm-5.3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3624,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1668,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.0416,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0791,
+          "deepseek-v4-pro": 0.0434,
+          "deepseek-v4.1-flash": 0.0589,
+          "gemini-4-argon": 0.0387,
+          "glm-5.3": 0.0375,
+          "glm-5.3-flash": 0.0375,
+          "gpt-5.6-luna": 0.085,
+          "gpt-6-luna": 0.0392,
+          "grok-4.7": 0.0655,
+          "hy3": 0.0755,
+          "hy4-flash": 0.1044,
+          "kimi-k3.1-pro": 0.0393,
+          "mimo-v2.6-flash": 0.0446,
+          "qwen3.7-plus": 0.1668,
+          "qwen4-max": 0.0847
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1668,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1668,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3998,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.3441,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0147,
+          "deepseek-v4-pro": 0.0117,
+          "deepseek-v4.1-flash": 0.0104,
+          "gemini-4-argon": 0.0296,
+          "glm-5.3": 0.021,
+          "glm-5.3-flash": 0.0171,
+          "gpt-5.6-luna": 0.0696,
+          "gpt-6-luna": 0.0047,
+          "grok-4.7": 0.058,
+          "hy3": 0.0173,
+          "hy4-flash": 0.0108,
+          "kimi-k3.1-pro": 0.0135,
+          "mimo-v2.6-flash": 0.3998,
+          "qwen3.7-plus": 0.3016,
+          "qwen4-max": 0.0203
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3998,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3998,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.8205,
+        "choice": "deepseek-v4-pro",
+        "confidence": 0.7373,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0009,
+          "deepseek-v4-pro": 0.8205,
+          "deepseek-v4.1-flash": 0.0107,
+          "gemini-4-argon": 0.0009,
+          "glm-5.3": 0.002,
+          "glm-5.3-flash": 0.0102,
+          "gpt-5.6-luna": 0.0016,
+          "gpt-6-luna": 0.0005,
+          "grok-4.7": 0.0005,
+          "hy3": 0.0085,
+          "hy4-flash": 0.0174,
+          "kimi-k3.1-pro": 0.002,
+          "mimo-v2.6-flash": 0.1176,
+          "qwen3.7-plus": 0.0007,
+          "qwen4-max": 0.006
+        },
+        "type": "choice"
+      },
+      "confidence": 0.8205,
+      "correct": false,
+      "expected": "gpt-5.6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.8205,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.2276,
+        "choice": "claude-haiku-5-5",
+        "confidence": 0.172,
+        "probabilities": {
+          "claude-haiku-5-5": 0.2276,
+          "deepseek-v4-pro": 0.0522,
+          "deepseek-v4.1-flash": 0.008,
+          "gemini-4-argon": 0.0094,
+          "glm-5.3": 0.0961,
+          "glm-5.3-flash": 0.2268,
+          "gpt-5.6-luna": 0.0258,
+          "gpt-6-luna": 0.0039,
+          "grok-4.7": 0.0434,
+          "hy3": 0.098,
+          "hy4-flash": 0.053,
+          "kimi-k3.1-pro": 0.028,
+          "mimo-v2.6-flash": 0.0316,
+          "qwen3.7-plus": 0.0836,
+          "qwen4-max": 0.0124
+        },
+        "type": "choice"
+      },
+      "confidence": 0.2276,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.2276,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.4295,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.2284,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0179,
+          "deepseek-v4-pro": 0.0277,
+          "deepseek-v4.1-flash": 0.042,
+          "gemini-4-argon": 0.0562,
+          "glm-5.3": 0.0439,
+          "glm-5.3-flash": 0.0738,
+          "gpt-5.6-luna": 0.4295,
+          "gpt-6-luna": 0.018,
+          "grok-4.7": 0.0449,
+          "hy3": 0.026,
+          "hy4-flash": 0.1068,
+          "kimi-k3.1-pro": 0.0097,
+          "mimo-v2.6-flash": 0.0314,
+          "qwen3.7-plus": 0.0528,
+          "qwen4-max": 0.0192
+        },
+        "type": "choice"
+      },
+      "confidence": 0.4295,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.4295,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1584,
+        "choice": "glm-5.3-flash",
+        "confidence": 0.0689,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0259,
+          "deepseek-v4-pro": 0.0702,
+          "deepseek-v4.1-flash": 0.0098,
+          "gemini-4-argon": 0.0662,
+          "glm-5.3": 0.1432,
+          "glm-5.3-flash": 0.1584,
+          "gpt-5.6-luna": 0.0789,
+          "gpt-6-luna": 0.0225,
+          "grok-4.7": 0.0516,
+          "hy3": 0.0492,
+          "hy4-flash": 0.088,
+          "kimi-k3.1-pro": 0.0231,
+          "mimo-v2.6-flash": 0.0543,
+          "qwen3.7-plus": 0.0951,
+          "qwen4-max": 0.0636
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1584,
+      "correct": false,
+      "expected": "qwen3.7-plus",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1584,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5694,
+        "choice": "gemini-4-argon",
+        "confidence": 0.3844,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0391,
+          "deepseek-v4-pro": 0.0212,
+          "deepseek-v4.1-flash": 0.0046,
+          "gemini-4-argon": 0.5694,
+          "glm-5.3": 0.0105,
+          "glm-5.3-flash": 0.0057,
+          "gpt-5.6-luna": 0.0259,
+          "gpt-6-luna": 0.0072,
+          "grok-4.7": 0.0553,
+          "hy3": 0.0065,
+          "hy4-flash": 0.0728,
+          "kimi-k3.1-pro": 0.0387,
+          "mimo-v2.6-flash": 0.0801,
+          "qwen3.7-plus": 0.0568,
+          "qwen4-max": 0.006
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5694,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5694,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3265,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.2133,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0513,
+          "deepseek-v4-pro": 0.0501,
+          "deepseek-v4.1-flash": 0.0188,
+          "gemini-4-argon": 0.0253,
+          "glm-5.3": 0.0178,
+          "glm-5.3-flash": 0.022,
+          "gpt-5.6-luna": 0.3265,
+          "gpt-6-luna": 0.0205,
+          "grok-4.7": 0.0745,
+          "hy3": 0.0131,
+          "hy4-flash": 0.0358,
+          "kimi-k3.1-pro": 0.0357,
+          "mimo-v2.6-flash": 0.028,
+          "qwen3.7-plus": 0.2409,
+          "qwen4-max": 0.0396
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3265,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3265,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5528,
+        "choice": "gemini-4-argon",
+        "confidence": 0.3827,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0109,
+          "deepseek-v4-pro": 0.0042,
+          "deepseek-v4.1-flash": 0.0032,
+          "gemini-4-argon": 0.5528,
+          "glm-5.3": 0.0745,
+          "glm-5.3-flash": 0.0745,
+          "gpt-5.6-luna": 0.0889,
+          "gpt-6-luna": 0.0087,
+          "grok-4.7": 0.0289,
+          "hy3": 0.0076,
+          "hy4-flash": 0.0601,
+          "kimi-k3.1-pro": 0.0082,
+          "mimo-v2.6-flash": 0.02,
+          "qwen3.7-plus": 0.0512,
+          "qwen4-max": 0.0062
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5528,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5528,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3081,
+        "choice": "qwen3.7-plus",
+        "confidence": 0.1412,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0629,
+          "deepseek-v4-pro": 0.0307,
+          "deepseek-v4.1-flash": 0.0099,
+          "gemini-4-argon": 0.0313,
+          "glm-5.3": 0.0158,
+          "glm-5.3-flash": 0.0282,
+          "gpt-5.6-luna": 0.0763,
+          "gpt-6-luna": 0.0419,
+          "grok-4.7": 0.0791,
+          "hy3": 0.0377,
+          "hy4-flash": 0.094,
+          "kimi-k3.1-pro": 0.0981,
+          "mimo-v2.6-flash": 0.0655,
+          "qwen3.7-plus": 0.3081,
+          "qwen4-max": 0.0206
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3081,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3081,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3131,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.1289,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0357,
+          "deepseek-v4-pro": 0.0425,
+          "deepseek-v4.1-flash": 0.0102,
+          "gemini-4-argon": 0.0362,
+          "glm-5.3": 0.0335,
+          "glm-5.3-flash": 0.0312,
+          "gpt-5.6-luna": 0.3131,
+          "gpt-6-luna": 0.0407,
+          "grok-4.7": 0.0824,
+          "hy3": 0.0442,
+          "hy4-flash": 0.0626,
+          "kimi-k3.1-pro": 0.0414,
+          "mimo-v2.6-flash": 0.0571,
+          "qwen3.7-plus": 0.109,
+          "qwen4-max": 0.0602
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3131,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3131,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.5642,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.6476,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0029,
+          "deepseek-v4-pro": 0.0023,
+          "deepseek-v4.1-flash": 0.0015,
+          "gemini-4-argon": 0.0022,
+          "glm-5.3": 0.0017,
+          "glm-5.3-flash": 0.0024,
+          "gpt-5.6-luna": 0.3858,
+          "gpt-6-luna": 0.004,
+          "grok-4.7": 0.0032,
+          "hy3": 0.0025,
+          "hy4-flash": 0.0038,
+          "kimi-k3.1-pro": 0.0022,
+          "mimo-v2.6-flash": 0.5642,
+          "qwen3.7-plus": 0.0152,
+          "qwen4-max": 0.0061
+        },
+        "type": "choice"
+      },
+      "confidence": 0.5642,
+      "correct": false,
+      "expected": "glm-5.3-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.5642,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.6051,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.4113,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0117,
+          "deepseek-v4-pro": 0.01,
+          "deepseek-v4.1-flash": 0.0166,
+          "gemini-4-argon": 0.0063,
+          "glm-5.3": 0.0515,
+          "glm-5.3-flash": 0.0506,
+          "gpt-5.6-luna": 0.6051,
+          "gpt-6-luna": 0.0137,
+          "grok-4.7": 0.007,
+          "hy3": 0.0213,
+          "hy4-flash": 0.0808,
+          "kimi-k3.1-pro": 0.0107,
+          "mimo-v2.6-flash": 0.0523,
+          "qwen3.7-plus": 0.0479,
+          "qwen4-max": 0.0146
+        },
+        "type": "choice"
+      },
+      "confidence": 0.6051,
+      "correct": false,
+      "expected": "mimo-v2.6-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.6051,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1806,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0749,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0435,
+          "deepseek-v4-pro": 0.0846,
+          "deepseek-v4.1-flash": 0.0633,
+          "gemini-4-argon": 0.0273,
+          "glm-5.3": 0.0239,
+          "glm-5.3-flash": 0.0522,
+          "gpt-5.6-luna": 0.1806,
+          "gpt-6-luna": 0.0634,
+          "grok-4.7": 0.022,
+          "hy3": 0.0564,
+          "hy4-flash": 0.0749,
+          "kimi-k3.1-pro": 0.057,
+          "mimo-v2.6-flash": 0.054,
+          "qwen3.7-plus": 0.1701,
+          "qwen4-max": 0.0269
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1806,
+      "correct": false,
+      "expected": "hy3",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1806,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.3171,
+        "choice": "mimo-v2.6-flash",
+        "confidence": 0.1753,
+        "probabilities": {
+          "claude-haiku-5-5": 0.033,
+          "deepseek-v4-pro": 0.1731,
+          "deepseek-v4.1-flash": 0.0094,
+          "gemini-4-argon": 0.0121,
+          "glm-5.3": 0.0271,
+          "glm-5.3-flash": 0.0322,
+          "gpt-5.6-luna": 0.085,
+          "gpt-6-luna": 0.0196,
+          "grok-4.7": 0.0139,
+          "hy3": 0.0519,
+          "hy4-flash": 0.0484,
+          "kimi-k3.1-pro": 0.0594,
+          "mimo-v2.6-flash": 0.3171,
+          "qwen3.7-plus": 0.0594,
+          "qwen4-max": 0.0583
+        },
+        "type": "choice"
+      },
+      "confidence": 0.3171,
+      "correct": false,
+      "expected": "deepseek-v4.1-flash",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.3171,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1881,
+        "choice": "gpt-5.6-luna",
+        "confidence": 0.0964,
+        "probabilities": {
+          "claude-haiku-5-5": 0.0248,
+          "deepseek-v4-pro": 0.0285,
+          "deepseek-v4.1-flash": 0.0217,
+          "gemini-4-argon": 0.0249,
+          "glm-5.3": 0.0933,
+          "glm-5.3-flash": 0.1637,
+          "gpt-5.6-luna": 0.1881,
+          "gpt-6-luna": 0.0439,
+          "grok-4.7": 0.0605,
+          "hy3": 0.0413,
+          "hy4-flash": 0.121,
+          "kimi-k3.1-pro": 0.0206,
+          "mimo-v2.6-flash": 0.0423,
+          "qwen3.7-plus": 0.0849,
+          "qwen4-max": 0.0404
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1881,
+      "correct": false,
+      "expected": "gpt-6-luna",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1881,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    },
+    {
+      "answer": {
+        "action": {
+          "act_probability": 1.0
+        },
+        "answer_confidence": 0.1905,
+        "choice": "gemini-4-argon",
+        "confidence": 0.109,
+        "probabilities": {
+          "claude-haiku-5-5": 0.125,
+          "deepseek-v4-pro": 0.0156,
+          "deepseek-v4.1-flash": 0.0147,
+          "gemini-4-argon": 0.1905,
+          "glm-5.3": 0.0287,
+          "glm-5.3-flash": 0.0386,
+          "gpt-5.6-luna": 0.0701,
+          "gpt-6-luna": 0.0141,
+          "grok-4.7": 0.036,
+          "hy3": 0.0976,
+          "hy4-flash": 0.152,
+          "kimi-k3.1-pro": 0.0263,
+          "mimo-v2.6-flash": 0.0533,
+          "qwen3.7-plus": 0.1023,
+          "qwen4-max": 0.0349
+        },
+        "type": "choice"
+      },
+      "confidence": 0.1905,
+      "correct": false,
+      "expected": "kimi-k3.1-pro",
+      "language": null,
+      "model": "multilingual",
+      "qid": "target_model",
+      "scores": {
+        "choice_accuracy": 0.0,
+        "mean_confidence": 0.1905,
+        "noul_accuracy": null,
+        "score_mae": null
+      },
+      "tags": []
+    }
+  ],
+  "config": {
+    "coverage_metric_definition": 2,
+    "dataset": "/tmp/router-eval.jsonl",
+    "dataset_sha256": "6d9db10b897b25cc96c5e4015d0327ffb96f60d8368f13bef0659dc4bb672ce9",
+    "device": "cpu",
+    "laya_version": "0.5.5",
+    "model": "multilingual",
+    "questions_sha256": "d9868b35108a246041269cb6fc489b09264c67234b08e20327d2c2d6b93a6917",
+    "revisions": {
+      "multilingual": "44240c3b14f06c5559c20adeb61eb6aa89fa2007"
+    },
+    "schema": "laya-evals-report/1",
+    "thresholds": {
+      "baseline_tolerance": {},
+      "max": {},
+      "min": {}
+    },
+    "timing": {
+      "batch_form": null,
+      "batch_size": null,
+      "chunks": 161,
+      "cost_metric": "per decision: that call divided by its own chunk size",
+      "latency_metric": "per request: the wall time of the call that returned it, unsplit",
+      "max_chunk": 1,
+      "min_confidence": null,
+      "min_confidence_sent": false,
+      "rows_alone": 161,
+      "rows_grouped": 0,
+      "sort_by_length": false,
+      "sort_by_length_sent": false
+    }
+  },
+  "overall": {
+    "aurc": 0.9236479140735707,
+    "brier": 0.2779503144720497,
+    "choice_accuracy": 0.11180124223602485,
+    "cost_per_decision_p50_ms": 1110.3555889994823,
+    "cost_per_decision_p95_ms": 2449.599560000024,
+    "ece": 0.3157583850931677,
+    "latency_p50_ms": 1110.3555889994823,
+    "latency_p95_ms": 2449.599560000024,
+    "mean_confidence": 0.4165993788819876,
+    "selective_accuracy@50": 0.13580246913580246,
+    "selective_accuracy@80": 0.11450381679389313
+  },
+  "slices": {
+    "model": {
+      "multilingual": {
+        "aurc": 0.9236479140735707,
+        "brier": 0.2779503144720497,
+        "choice_accuracy": 0.11180124223602485,
+        "ece": 0.3157583850931677,
+        "mean_confidence": 0.4165993788819876,
+        "selective_accuracy@50": 0.13580246913580246,
+        "selective_accuracy@80": 0.11450381679389313
+      }
+    },
+    "qid": {
+      "target_model": {
+        "aurc": 0.9236479140735707,
+        "brier": 0.2779503144720497,
+        "choice_accuracy": 0.11180124223602485,
+        "ece": 0.3157583850931677,
+        "mean_confidence": 0.4165993788819876,
+        "selective_accuracy@50": 0.13580246913580246,
+        "selective_accuracy@80": 0.11450381679389313
+      }
+    }
+  }
+}
